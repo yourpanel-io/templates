@@ -1,0 +1,13 @@
+slug: wordpress
+name: "WordPress"
+description: "Blog and website builder with its database"
+about: "The most widely used website builder. Themes, plugins and uploads are kept on a volume, posts and settings in MariaDB."
+version: 1.0.0
+tags: ["CMS"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://wordpress.org" }
+  - { label: "Documentation", url: "https://wordpress.org/documentation/" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 7 }
+check: { path: "/wp-admin/install.php", status: [200], contains: "WordPress" }
+notes: "Open the address and finish the installation: site title and admin account."

@@ -1,0 +1,14 @@
+slug: directus
+name: "Directus"
+description: "Headless CMS and API over SQL"
+about: "An admin app and instant REST and GraphQL API for any SQL database."
+version: 1.0.0
+tags: ["CMS", "Developer"]
+license: "BSL-1.1"
+links:
+  - { label: "Website", url: "https://directus.io" }
+  - { label: "Documentation", url: "https://docs.directus.io" }
+  - { label: "Source code", url: "https://github.com/directus/directus" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/server/health", status: [200] }
+notes: "Sign in with the admin email and password you chose."

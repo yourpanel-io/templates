@@ -1,0 +1,12 @@
+slug: it-tools
+name: "IT Tools"
+description: "Handy tools for developers"
+about: "Converters, generators and formatters in one page: hashes, UUIDs, JSON, cron, colours and many more."
+version: 1.0.0
+tags: ["Developer"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://it-tools.tech" }
+  - { label: "Source code", url: "https://github.com/CorentinTh/it-tools" }
+needs: { cpu: "0.1", memoryMB: 64, diskGB: 0 }
+check: { path: "/", status: [200], contains: "IT Tools" }

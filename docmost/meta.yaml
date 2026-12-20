@@ -1,0 +1,14 @@
+slug: docmost
+name: "Docmost"
+description: "Collaborative wiki and documentation"
+about: "A wiki with real-time collaboration, spaces, permissions and diagrams. Uses Postgres for its data and Redis for live editing."
+version: 1.0.0
+tags: ["Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://docmost.com" }
+  - { label: "Documentation", url: "https://docmost.com/docs" }
+  - { label: "Source code", url: "https://github.com/docmost/docmost" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 8 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address and set up your workspace and admin account."

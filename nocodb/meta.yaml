@@ -1,0 +1,14 @@
+slug: nocodb
+name: "NocoDB"
+description: "Spreadsheet interface over a database"
+about: "Turns a database into a smart spreadsheet: grids, forms, kanban and an API."
+version: 1.0.0
+tags: ["Developer"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://nocodb.com" }
+  - { label: "Documentation", url: "https://docs.nocodb.com" }
+  - { label: "Source code", url: "https://github.com/nocodb/nocodb" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 4 }
+check: { path: "/api/v1/health", status: [200] }
+notes: "Open the address and sign up: the first account is the owner."

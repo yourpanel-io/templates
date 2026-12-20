@@ -1,0 +1,13 @@
+slug: redmine
+name: "Redmine"
+description: "Project management and issue tracking"
+about: "Issue tracking, wikis, time tracking and Gantt charts for many projects."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://www.redmine.org" }
+  - { label: "Documentation", url: "https://www.redmine.org/guide" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/", status: [200], contains: "Redmine" }
+notes: "Sign in with user admin and password admin; you are asked for a new password at once."

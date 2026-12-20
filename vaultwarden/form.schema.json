@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "vaultwarden",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "signups": {
+      "type": "boolean",
+      "title": "Allow anyone to register",
+      "default": true,
+      "description": "Switch off after creating your own account."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "vaultwarden/server:1.34.3-alpine",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

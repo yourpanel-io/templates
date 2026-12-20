@@ -1,0 +1,13 @@
+slug: mediawiki
+name: "MediaWiki"
+description: "The wiki software behind Wikipedia"
+about: "A wiki for documentation and knowledge bases."
+version: 1.0.0
+tags: ["CMS"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://www.mediawiki.org" }
+  - { label: "Documentation", url: "https://www.mediawiki.org/wiki/Manual:Contents" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 5 }
+check: { path: "/mw-config/index.php", status: [200] }
+notes: "Open the address and run the installer. Afterwards it gives you LocalSettings.php to place in the app; ask your admin or use a volume for it."

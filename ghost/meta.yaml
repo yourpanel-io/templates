@@ -1,0 +1,14 @@
+slug: ghost
+name: "Ghost"
+description: "Publishing and newsletters"
+about: "A publishing platform for blogs, newsletters and paid memberships."
+version: 1.0.0
+tags: ["CMS"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://ghost.org" }
+  - { label: "Documentation", url: "https://docs.ghost.org" }
+  - { label: "Source code", url: "https://github.com/TryGhost/Ghost" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/", status: [200] }
+notes: "Create the admin account at /ghost on the address."

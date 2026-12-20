@@ -1,0 +1,13 @@
+slug: vaultwarden
+name: "Vaultwarden"
+description: "Password manager compatible with Bitwarden apps"
+about: "A light server for the Bitwarden password manager apps and browser extensions."
+version: 1.0.0
+tags: ["Security"]
+license: "AGPL-3.0"
+links:
+  - { label: "Source code", url: "https://github.com/dani-garcia/vaultwarden" }
+  - { label: "Documentation", url: "https://github.com/dani-garcia/vaultwarden/wiki" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/alive", status: [200] }
+notes: "Open the address and create your account, then set Allow anyone to register to off in the service's environment (SIGNUPS_ALLOWED=false) and deploy."

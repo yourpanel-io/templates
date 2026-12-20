@@ -1,0 +1,13 @@
+slug: pgadmin
+name: "pgAdmin"
+description: "Administration for Postgres"
+about: "The standard administration tool for Postgres, in the browser."
+version: 1.0.0
+tags: ["Developer"]
+license: "PostgreSQL"
+links:
+  - { label: "Website", url: "https://www.pgadmin.org" }
+  - { label: "Documentation", url: "https://www.pgadmin.org/docs/" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 1 }
+check: { path: "/misc/ping", status: [200] }
+notes: "Sign in with the email and password you chose. Add a server using a database service's name as host."

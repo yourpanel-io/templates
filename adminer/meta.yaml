@@ -1,0 +1,13 @@
+slug: adminer
+name: "Adminer"
+description: "Database management in one page"
+about: "A small web client for Postgres, MySQL, MariaDB and more. Sign in with a database's name as the server, for example orders-db, and its user and password."
+version: 1.0.0
+tags: ["Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://www.adminer.org" }
+  - { label: "Source code", url: "https://github.com/vrana/adminer" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 0 }
+check: { path: "/", status: [200], contains: "Adminer" }
+notes: "As server enter the name of a database service in this project; user, password and database are on that service's page."

@@ -1,0 +1,14 @@
+slug: gitea
+name: "Gitea"
+description: "Lightweight Git hosting"
+about: "Self-hosted Git with pull requests, issues, packages and CI. This template serves Git over HTTPS; SSH access is switched off."
+version: 1.0.0
+tags: ["Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://about.gitea.com" }
+  - { label: "Documentation", url: "https://docs.gitea.com" }
+  - { label: "Source code", url: "https://github.com/go-gitea/gitea" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 7 }
+check: { path: "/", status: [200] }
+notes: "Open the address, confirm the installation page (the database is filled in), and register: the first account is the admin."

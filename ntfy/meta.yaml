@@ -1,0 +1,13 @@
+slug: ntfy
+name: "ntfy"
+description: "Notifications over simple HTTP requests"
+about: "Publish a notification with a PUT or POST, receive it on your phone or desktop."
+version: 1.0.0
+tags: ["Notifications"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://ntfy.sh" }
+  - { label: "Documentation", url: "https://docs.ntfy.sh" }
+  - { label: "Source code", url: "https://github.com/binwiederhier/ntfy" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/v1/health", status: [200] }

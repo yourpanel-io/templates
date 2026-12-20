@@ -1,0 +1,13 @@
+slug: uptime-kuma
+name: "Uptime Kuma"
+description: "Status pages and uptime checks"
+about: "Watches your sites and services over HTTP, TCP, ping and more, alerts you when one goes down, and publishes status pages."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://uptime.kuma.pet" }
+  - { label: "Source code", url: "https://github.com/louislam/uptime-kuma" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 2 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address and create the admin account on the first page."

@@ -1,0 +1,13 @@
+slug: homepage
+name: "Homepage"
+description: "Start page for your services"
+about: "A dashboard of links and widgets for everything you run."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://gethomepage.dev" }
+  - { label: "Source code", url: "https://github.com/gethomepage/homepage" }
+needs: { cpu: "0.1", memoryMB: 256, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Edit the YAML files in the config volume through Volumes, Browse files."

@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "listmonk",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminUser": {
+      "type": "string",
+      "title": "Admin user",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{3,40}$"
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "listmonk/listmonk:latest",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

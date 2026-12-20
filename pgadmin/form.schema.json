@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "pgadmin",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Sign-in email",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "description": "Enter an email address."
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "dpage/pgadmin4:9",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

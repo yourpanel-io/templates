@@ -1,0 +1,14 @@
+slug: metabase
+name: "Metabase"
+description: "Dashboards over your databases"
+about: "Ask questions of your data and share dashboards, without writing SQL. Its own settings are kept in Postgres."
+version: 1.0.0
+tags: ["Analytics"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.metabase.com" }
+  - { label: "Documentation", url: "https://www.metabase.com/docs/latest/" }
+  - { label: "Source code", url: "https://github.com/metabase/metabase" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 2 }
+check: { path: "/api/health", status: [200] }
+notes: "The first start takes a few minutes. Then open the address and follow the set-up."

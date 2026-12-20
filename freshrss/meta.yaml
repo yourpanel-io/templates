@@ -1,0 +1,13 @@
+slug: freshrss
+name: "FreshRSS"
+description: "Feed reader"
+about: "A fast feed reader for many users, with mobile apps through its APIs."
+version: 1.0.0
+tags: ["Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://freshrss.org" }
+  - { label: "Source code", url: "https://github.com/FreshRSS/FreshRSS" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 3 }
+check: { path: "/i/", status: [200] }
+notes: "Open the address and follow the installation; choose SQLite unless you add a database."

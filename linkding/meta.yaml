@@ -1,0 +1,13 @@
+slug: linkding
+name: "linkding"
+description: "Bookmark manager"
+about: "A minimal, fast bookmark manager with tags, search and browser extensions."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/sissbruecker/linkding" }
+  - { label: "Documentation", url: "https://linkding.link" }
+needs: { cpu: "0.1", memoryMB: 256, diskGB: 1 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the admin user and password you chose."

@@ -1,0 +1,13 @@
+slug: gotify
+name: "Gotify"
+description: "Push notifications server"
+about: "Send messages to your phone or browser from scripts and services with a simple HTTP call."
+version: 1.0.0
+tags: ["Notifications"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://gotify.net" }
+  - { label: "Source code", url: "https://github.com/gotify/server" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the admin user and password you chose."

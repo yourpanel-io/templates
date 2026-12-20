@@ -1,0 +1,33 @@
+# Checks every template on each pull request, the way a panel will use it.
+name: Check templates
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the template tool
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download tools --repo "$GITHUB_REPOSITORY" --pattern yp-template-linux-amd64 --output yp-template
+          chmod +x yp-template
+      - name: Only template folders hold only template files
+        run: |
+          bad=0
+          for d in */; do
+            d=${d%/}
+            [ -f "$d/meta.yaml" ] || { echo "::error::$d has no meta.yaml"; bad=1; continue; }
+            for f in "$d"/* "$d"/.[!.]*; do
+              [ -e "$f" ] || continue
+              case "$(basename "$f")" in meta.yaml|form.schema.json|template.js|logo.svg|logo.png) ;; *) echo "::error file=$f::a template holds meta.yaml, form.schema.json, template.js and a logo, and nothing else"; bad=1;; esac
+            done
+          done
+          exit $bad
+      - name: Check
+        run: ./yp-template check

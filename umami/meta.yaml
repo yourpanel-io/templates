@@ -1,0 +1,14 @@
+slug: umami
+name: "Umami"
+description: "Privacy-friendly web analytics"
+about: "Simple web analytics without cookies. Add one script tag to your site and see visitors, pages and referrers."
+version: 1.0.0
+tags: ["Analytics"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://umami.is" }
+  - { label: "Documentation", url: "https://umami.is/docs" }
+  - { label: "Source code", url: "https://github.com/umami-software/umami" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 2 }
+check: { path: "/api/heartbeat", status: [200] }
+notes: "Sign in with user admin and password umami, then change the password under Profile."

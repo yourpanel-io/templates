@@ -1,0 +1,11 @@
+slug: whoami
+name: "whoami"
+description: "Shows the request it received"
+about: "A tiny server that answers with the request's headers and the replica that served it. Useful for trying domains, scaling and load spreading."
+version: 1.0.0
+tags: ["Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Source code", url: "https://github.com/traefik/whoami" }
+needs: { cpu: "0.05", memoryMB: 32, diskGB: 0 }
+check: { path: "/", status: [200], contains: "Hostname" }

@@ -1,0 +1,14 @@
+slug: nextcloud
+name: "Nextcloud"
+description: "Files, calendars and contacts"
+about: "Your own cloud for files, with sharing, calendars, contacts and apps."
+version: 1.0.0
+tags: ["Storage"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://nextcloud.com" }
+  - { label: "Documentation", url: "https://docs.nextcloud.com" }
+  - { label: "Source code", url: "https://github.com/nextcloud/server" }
+needs: { cpu: "1", memoryMB: 1024, diskGB: 12 }
+check: { path: "/status.php", status: [200], contains: "\"installed\":true" }
+notes: "The first start installs Nextcloud and takes a few minutes. Sign in with the admin user and password you chose."

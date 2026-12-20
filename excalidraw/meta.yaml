@@ -1,0 +1,12 @@
+slug: excalidraw
+name: "Excalidraw"
+description: "Whiteboard for hand-drawn diagrams"
+about: "A whiteboard for sketching diagrams that look hand-drawn. Drawings stay in your browser."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://excalidraw.com" }
+  - { label: "Source code", url: "https://github.com/excalidraw/excalidraw" }
+needs: { cpu: "0.1", memoryMB: 64, diskGB: 0 }
+check: { path: "/", status: [200], contains: "Excalidraw" }

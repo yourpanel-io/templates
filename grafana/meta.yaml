@@ -1,0 +1,14 @@
+slug: grafana
+name: "Grafana"
+description: "Charts and dashboards"
+about: "Dashboards over Prometheus, Loki, SQL databases and many other sources."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://grafana.com/oss/grafana/" }
+  - { label: "Documentation", url: "https://grafana.com/docs/grafana/latest/" }
+  - { label: "Source code", url: "https://github.com/grafana/grafana" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 2 }
+check: { path: "/api/health", status: [200] }
+notes: "Sign in with the admin user and password you chose; the password is also in the service's environment as GF_SECURITY_ADMIN_PASSWORD."

@@ -1,0 +1,13 @@
+slug: memos
+name: "Memos"
+description: "Quick notes, like a private timeline"
+about: "A light note-taking hub: write short notes in Markdown, tag them, find them again."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.usememos.com" }
+  - { label: "Source code", url: "https://github.com/usememos/memos" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Open the address and sign up: the first account is the admin."

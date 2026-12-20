@@ -1,0 +1,12 @@
+slug: changedetection
+name: "changedetection.io"
+description: "Watch web pages for changes"
+about: "Get notified when a web page changes: prices, stock, news, documents."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://changedetection.io" }
+  - { label: "Source code", url: "https://github.com/dgtlmoon/changedetection.io" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 2 }
+check: { path: "/", status: [200] }

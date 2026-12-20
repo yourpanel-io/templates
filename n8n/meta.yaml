@@ -1,0 +1,14 @@
+slug: n8n
+name: "n8n"
+description: "Workflow automation for teams"
+about: "Build automations visually, run them on a schedule or on webhooks, with hundreds of integrations. Workflows, credentials and run history are kept in its own Postgres database."
+version: 1.0.0
+tags: ["Automation"]
+license: "Sustainable Use License"
+links:
+  - { label: "Website", url: "https://n8n.io" }
+  - { label: "Documentation", url: "https://docs.n8n.io" }
+  - { label: "Source code", url: "https://github.com/n8n-io/n8n" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 5 }
+check: { path: "/healthz", status: [200] }
+notes: "Open the address and create the owner account on the first page."

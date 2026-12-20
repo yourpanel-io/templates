@@ -1,0 +1,13 @@
+slug: static-site
+name: "Static site"
+description: "A web server for your own files"
+about: "nginx serving a volume. Upload your HTML, CSS and images through Volumes, Browse files, and they are online."
+version: 1.0.0
+tags: ["Developer"]
+license: "BSD-2-Clause"
+links:
+  - { label: "Website", url: "https://nginx.org" }
+  - { label: "Documentation", url: "https://nginx.org/en/docs/" }
+needs: { cpu: "0.05", memoryMB: 64, diskGB: 1 }
+check: { path: "/", status: [200], contains: "nginx" }
+notes: "Replace index.html through the service's Volumes tab: Browse files, Upload."

@@ -1,0 +1,14 @@
+slug: kanboard
+name: "Kanboard"
+description: "Kanban project management"
+about: "A simple, visual way to manage tasks on kanban boards."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://kanboard.org" }
+  - { label: "Documentation", url: "https://docs.kanboard.org" }
+  - { label: "Source code", url: "https://github.com/kanboard/kanboard" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 3 }
+check: { path: "/login", status: [200] }
+notes: "Sign in with user admin and password admin, then change the password."

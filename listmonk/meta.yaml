@@ -1,0 +1,14 @@
+slug: listmonk
+name: "listmonk"
+description: "Newsletters and mailing lists"
+about: "Send newsletters and manage subscribers, with templates, campaigns and analytics."
+version: 1.0.0
+tags: ["Marketing"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://listmonk.app" }
+  - { label: "Documentation", url: "https://listmonk.app/docs/" }
+  - { label: "Source code", url: "https://github.com/knadh/listmonk" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 4 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the admin user and password you chose, then set up your mail server under Settings, SMTP."

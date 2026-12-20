@@ -1,0 +1,14 @@
+slug: miniflux
+name: "Miniflux"
+description: "Minimalist feed reader"
+about: "A feed reader that is fast and gets out of the way."
+version: 1.0.0
+tags: ["Productivity"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://miniflux.app" }
+  - { label: "Documentation", url: "https://miniflux.app/docs/" }
+  - { label: "Source code", url: "https://github.com/miniflux/v2" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 2 }
+check: { path: "/healthcheck", status: [200] }
+notes: "Sign in with the admin user and password you chose."
