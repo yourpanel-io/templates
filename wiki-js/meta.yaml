@@ -1,0 +1,14 @@
+slug: wiki-js
+name: "Wiki.js"
+description: "Wiki"
+about: "A modern wiki with a Markdown and visual editor, search, and sign-in through many providers."
+version: 1.0.0
+tags: ["Documentation"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://js.wiki" }
+  - { label: "Documentation", url: "https://docs.requarks.io" }
+  - { label: "Source code", url: "https://github.com/requarks/wiki" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 3 }
+check: { path: "/", status: [200] }
+notes: "Open the address to finish the setup: enter the admin's email and password and the site's address."

@@ -1,0 +1,14 @@
+slug: docuseal
+name: "DocuSeal"
+description: "Document signing"
+about: "Fill in and sign documents online: build forms from PDFs, send them for signing and keep the signed copies."
+version: 1.0.0
+tags: ["Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.docuseal.com" }
+  - { label: "Documentation", url: "https://www.docuseal.com/docs" }
+  - { label: "Source code", url: "https://github.com/docusealco/docuseal" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 5 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address and create the admin account."

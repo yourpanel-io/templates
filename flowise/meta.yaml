@@ -1,0 +1,14 @@
+slug: flowise
+name: "Flowise"
+description: "Build AI agents visually"
+about: "Build AI agents and language model workflows by connecting blocks on a canvas, and call them through an API."
+version: 1.0.0
+tags: ["AI", "Automation"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://flowiseai.com" }
+  - { label: "Documentation", url: "https://docs.flowiseai.com" }
+  - { label: "Source code", url: "https://github.com/FlowiseAI/Flowise" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 4 }
+check: { path: "/api/v1/ping", status: [200] }
+notes: "Open the address and create the admin account."

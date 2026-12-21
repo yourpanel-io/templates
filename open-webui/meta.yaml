@@ -1,0 +1,14 @@
+slug: open-webui
+name: "Open WebUI"
+description: "Chat interface for AI models"
+about: "A self-hosted chat interface for language models, working with Ollama and any service that speaks the OpenAI API."
+version: 1.0.0
+tags: ["AI"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Website", url: "https://openwebui.com" }
+  - { label: "Documentation", url: "https://docs.openwebui.com" }
+  - { label: "Source code", url: "https://github.com/open-webui/open-webui" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 8 }
+check: { path: "/health", status: [200] }
+notes: "Open the address and create an account: the first one becomes the admin. Add a model connection under Admin settings, Connections."

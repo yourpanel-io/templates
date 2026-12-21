@@ -1,0 +1,14 @@
+slug: paperless-ngx
+name: "Paperless-ngx"
+description: "Document management"
+about: "Scan, index and archive your paper documents. Text is recognised, so every document can be searched."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://docs.paperless-ngx.com" }
+  - { label: "Documentation", url: "https://docs.paperless-ngx.com" }
+  - { label: "Source code", url: "https://github.com/paperless-ngx/paperless-ngx" }
+needs: { cpu: "1", memoryMB: 1536, diskGB: 15 }
+check: { path: "/accounts/login/", status: [200] }
+notes: "Sign in as admin with the password you chose. If you left it empty, it is under the service's Environment as PAPERLESS_ADMIN_PASSWORD."

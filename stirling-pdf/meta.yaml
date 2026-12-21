@@ -1,0 +1,14 @@
+slug: stirling-pdf
+name: "Stirling-PDF"
+description: "PDF tools in the browser"
+about: "Merge, split, convert, compress, sign and edit PDF files in the browser. Files are worked on by your own server and not kept."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.stirlingpdf.com" }
+  - { label: "Documentation", url: "https://docs.stirlingpdf.com" }
+  - { label: "Source code", url: "https://github.com/Stirling-Tools/Stirling-PDF" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 3 }
+check: { path: "/", status: [200] }
+notes: "Open the address and choose a tool. There is no sign-in: anyone who has the address can use it."

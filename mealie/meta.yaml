@@ -1,0 +1,14 @@
+slug: mealie
+name: "Mealie"
+description: "Recipes and meal planning"
+about: "Keep your recipes in one place, import them from any web page, and plan meals and shopping lists."
+version: 1.0.0
+tags: ["Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://mealie.io" }
+  - { label: "Documentation", url: "https://docs.mealie.io" }
+  - { label: "Source code", url: "https://github.com/mealie-recipes/mealie" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 3 }
+check: { path: "/api/app/about", status: [200] }
+notes: "Open the address and create the first account: it becomes the admin."

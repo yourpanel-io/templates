@@ -1,0 +1,14 @@
+slug: actual-budget
+name: "Actual Budget"
+description: "Personal budgeting"
+about: "A fast, private app for personal finance and envelope budgeting, with sync between your devices."
+version: 1.0.0
+tags: ["Finance"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://actualbudget.org" }
+  - { label: "Documentation", url: "https://actualbudget.org/docs" }
+  - { label: "Source code", url: "https://github.com/actualbudget/actual" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Open the address and set the server password."

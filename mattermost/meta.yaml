@@ -1,0 +1,14 @@
+slug: mattermost
+name: "Mattermost"
+description: "Team chat"
+about: "Team messaging with channels, threads, calls and integrations, kept on your own server."
+version: 1.0.0
+tags: ["Communication"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://mattermost.com" }
+  - { label: "Documentation", url: "https://docs.mattermost.com" }
+  - { label: "Source code", url: "https://github.com/mattermost/mattermost" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 8 }
+check: { path: "/api/v4/system/ping", status: [200] }
+notes: "Open the address and create the first account: it becomes the system admin."

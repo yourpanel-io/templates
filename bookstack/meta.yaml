@@ -1,0 +1,14 @@
+slug: bookstack
+name: "BookStack"
+description: "Wiki and documentation"
+about: "Organise documentation as shelves, books, chapters and pages, with a friendly editor and search."
+version: 1.0.0
+tags: ["Documentation"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.bookstackapp.com" }
+  - { label: "Documentation", url: "https://www.bookstackapp.com/docs" }
+  - { label: "Source code", url: "https://github.com/BookStackApp/BookStack" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 4 }
+check: { path: "/login", status: [200] }
+notes: "Sign in with admin@admin.com and the password password, then change both under My account."
