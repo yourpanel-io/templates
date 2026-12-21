@@ -1,0 +1,14 @@
+slug: drawio
+name: "draw.io"
+description: "Diagrams in the browser"
+about: "Draw flowcharts, network diagrams, org charts and wireframes in the browser. Diagrams are saved to your own device, not to the server."
+version: 1.0.0
+tags: ["Productivity"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://www.drawio.com" }
+  - { label: "Documentation", url: "https://www.drawio.com/doc" }
+  - { label: "Source code", url: "https://github.com/jgraph/docker-drawio" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and start a diagram. Save it to your device or export it from the File menu."
