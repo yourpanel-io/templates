@@ -1,0 +1,14 @@
+slug: alerta
+name: "Alerta"
+description: "Alert console"
+about: "Collects alerts from many monitoring tools, merges duplicates and shows them on one console with an API."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://alerta.io" }
+  - { label: "Documentation", url: "https://docs.alerta.io" }
+  - { label: "Source code", url: "https://github.com/alerta/alerta" }
+needs: { cpu: "0.3", memoryMB: 512, diskGB: 10 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the admin email and password from the form. Make API keys for your monitoring tools under API keys."

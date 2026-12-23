@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "ackee",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminUser": {
+      "type": "string",
+      "title": "User",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "allowOrigin": {
+      "type": "string",
+      "title": "Allowed site addresses",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 500,
+      "default": "",
+      "description": "The sites that send visits, such as https://example.com, separated by commas."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "electerious/ackee:3.7.3",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

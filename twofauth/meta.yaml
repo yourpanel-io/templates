@@ -1,0 +1,13 @@
+slug: twofauth
+name: "2FAuth"
+description: "Two-factor codes in the browser"
+about: "Keep your two-factor accounts in one web app and generate their one-time codes on a phone or a computer."
+version: 1.0.0
+tags: ["Security"]
+license: "AGPL-3.0"
+links:
+  - { label: "Documentation", url: "https://docs.2fauth.app" }
+  - { label: "Source code", url: "https://github.com/Bubka/2FAuth" }
+needs: { cpu: "0.2", memoryMB: 256, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Open the address and register: the first account becomes the administrator. Keep a copy of the APP_KEY environment variable, stored secrets may need it."

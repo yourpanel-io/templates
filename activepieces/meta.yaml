@@ -1,0 +1,14 @@
+slug: activepieces
+name: "Activepieces"
+description: "Workflow automation"
+about: "Build automations from triggers and steps with many ready-made integrations, and run them on a schedule or on webhooks."
+version: 1.0.0
+tags: ["Automation"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.activepieces.com" }
+  - { label: "Documentation", url: "https://www.activepieces.com/docs" }
+  - { label: "Source code", url: "https://github.com/activepieces/activepieces" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 12 }
+check: { path: "/api/v1/flags", status: [200] }
+notes: "Open the address and sign up: the first account owns the platform. The first start takes a few minutes. Flow code runs without a sandbox, so give accounts only to people you trust."

@@ -1,0 +1,14 @@
+slug: ampache
+name: "Ampache"
+description: "Music and video streaming"
+about: "Stream your own music and videos to a browser or to apps. The database runs inside the app's container, as the project's image is made."
+version: 1.0.0
+tags: ["Media"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://ampache.org" }
+  - { label: "Documentation", url: "https://github.com/ampache/ampache/wiki" }
+  - { label: "Source code", url: "https://github.com/ampache/ampache" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 25 }
+check: { path: "/login.php", status: [200] }
+notes: "The first start sets up the database and takes a few minutes. Sign in with the admin user and password from the form, then add a catalog for the folder /media."

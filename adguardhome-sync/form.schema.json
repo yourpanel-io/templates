@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "adguardhome-sync",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "originUrl": {
+      "type": "string",
+      "title": "Origin address",
+      "default": "https://origin.example.com",
+      "description": "The AdGuard Home to copy from. Replace the example with yours.",
+      "pattern": "^https?://[^\\s]+$",
+      "maxLength": 300
+    },
+    "originUsername": {
+      "type": "string",
+      "title": "Origin user",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "originPassword": {
+      "type": "string",
+      "title": "Origin password",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 500,
+      "default": "",
+      "x-secret": true
+    },
+    "replicaUrl": {
+      "type": "string",
+      "title": "Replica address",
+      "default": "https://replica.example.com",
+      "description": "The AdGuard Home to copy to. Replace the example with yours.",
+      "pattern": "^https?://[^\\s]+$",
+      "maxLength": 300
+    },
+    "replicaUsername": {
+      "type": "string",
+      "title": "Replica user",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "replicaPassword": {
+      "type": "string",
+      "title": "Replica password",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 500,
+      "default": "",
+      "x-secret": true
+    },
+    "cron": {
+      "type": "string",
+      "title": "Schedule",
+      "default": "0 */2 * * *",
+      "description": "A cron expression.",
+      "maxLength": 100
+    },
+    "statusPassword": {
+      "type": "string",
+      "title": "Status page password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/bakito/adguardhome-sync:v0.10.3",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

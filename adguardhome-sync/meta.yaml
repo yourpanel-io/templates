@@ -1,0 +1,12 @@
+slug: adguardhome-sync
+name: "AdGuard Home Sync"
+description: "Copy settings between AdGuard Homes"
+about: "Copies filters, rewrites, clients and other settings from one AdGuard Home instance to a replica on a schedule, with a small status page."
+version: 1.0.0
+tags: ["Networking"]
+license: "Apache-2.0"
+links:
+  - { label: "Source code", url: "https://github.com/bakito/adguardhome-sync" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [401, 200] }
+notes: "Enter the addresses and passwords of your two AdGuard Home instances before installing, or change them in the environment afterwards. Both must already be set up and reachable from this server. Sign in to the status page with the user and password from the form."

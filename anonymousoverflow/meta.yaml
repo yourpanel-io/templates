@@ -1,0 +1,12 @@
+slug: anonymousoverflow
+name: "AnonymousOverflow"
+description: "Private Stack Overflow reader"
+about: "Read Stack Overflow and Stack Exchange questions through your own server, without tracking scripts or ads."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MPL-2.0"
+links:
+  - { label: "Source code", url: "https://github.com/httpjamesm/AnonymousOverflow" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and paste a question's link. There is no sign-in."

@@ -1,0 +1,12 @@
+slug: thirteen-ft
+name: "13ft"
+description: "Read pages behind paywalls"
+about: "A small self-hosted page fetcher: give it an article's address and it requests the page the way a search engine would, then shows it to you."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/wasi-master/13ft" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and paste the link of the page to read. There is no sign-in, so anyone who knows the address can use it."

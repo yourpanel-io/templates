@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "alerta",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Admin email",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "maxLength": 200
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "alerta/alerta-web:9.2.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

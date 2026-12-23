@@ -1,0 +1,14 @@
+slug: affine
+name: "AFFiNE"
+description: "Docs, whiteboards and tables"
+about: "A workspace for notes, whiteboards and database tables that several people can edit together."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://affine.pro" }
+  - { label: "Documentation", url: "https://docs.affine.pro" }
+  - { label: "Source code", url: "https://github.com/toeverything/AFFiNE" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 21 }
+check: { path: "/info", status: [200] }
+notes: "Open the address and create the administrator account. AI features that need vector search are not available with the plain Postgres used here."

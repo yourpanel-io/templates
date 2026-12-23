@@ -1,0 +1,14 @@
+slug: akaunting
+name: "Akaunting"
+description: "Accounting for small businesses"
+about: "Invoices, expenses, bank accounts and reports for a small business, in the browser."
+version: 1.0.0
+tags: ["Finance"]
+license: "BUSL-1.1"
+links:
+  - { label: "Website", url: "https://akaunting.com" }
+  - { label: "Documentation", url: "https://akaunting.com/hc" }
+  - { label: "Source code", url: "https://github.com/akaunting/akaunting" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 15 }
+check: { path: "/", status: [200, 302] }
+notes: "The first start installs Akaunting and takes a few minutes. Sign in with the admin email and password from the form. The licence limits free production use to two users, one company or 1000 invoices."

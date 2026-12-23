@@ -1,0 +1,13 @@
+slug: anibridge
+name: "AniBridge"
+description: "Sync anime watch history"
+about: "Keeps watch progress and ratings in step between Plex, Jellyfin or Emby and list trackers such as AniList and MyAnimeList."
+version: 1.0.0
+tags: ["Media"]
+license: "MIT"
+links:
+  - { label: "Documentation", url: "https://anibridge.eliasbenb.dev" }
+  - { label: "Source code", url: "https://github.com/anibridge/anibridge" }
+needs: { cpu: "0.3", memoryMB: 512, diskGB: 2 }
+check: { path: "/", status: [200, 401] }
+notes: "Sign in with the user and password from the form, then add a profile with your library and list accounts in the settings."

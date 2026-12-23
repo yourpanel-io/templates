@@ -1,0 +1,14 @@
+slug: fourga-boards
+name: "4ga Boards"
+description: "Kanban boards for teams"
+about: "Plan projects on kanban boards with cards, tasks, labels and comments, updated live for everyone."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://4gaboards.com" }
+  - { label: "Documentation", url: "https://docs.4gaboards.com" }
+  - { label: "Source code", url: "https://github.com/RARgames/4gaBoards" }
+needs: { cpu: "0.3", memoryMB: 512, diskGB: 13 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the admin email and password from the form. Open registration is off; turn it on in the settings if you want it."

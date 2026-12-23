@@ -1,0 +1,12 @@
+slug: anchor
+name: "Anchor"
+description: "Notes"
+about: "A notes app with tags, colours, sharing and offline-friendly mobile apps."
+version: 1.0.0
+tags: ["Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Source code", url: "https://github.com/ZhFahim/anchor" }
+needs: { cpu: "0.3", memoryMB: 384, diskGB: 7 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address and create your account: the first one becomes the administrator."

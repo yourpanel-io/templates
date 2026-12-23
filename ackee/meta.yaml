@@ -1,0 +1,14 @@
+slug: ackee
+name: "Ackee"
+description: "Privacy-friendly web analytics"
+about: "Analytics for your websites without cookies or personal data, with a tracking script and a clear dashboard."
+version: 1.0.0
+tags: ["Analytics"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://ackee.electerious.com" }
+  - { label: "Documentation", url: "https://docs.ackee.electerious.com" }
+  - { label: "Source code", url: "https://github.com/electerious/Ackee" }
+needs: { cpu: "0.2", memoryMB: 256, diskGB: 10 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the user and password from the form, then add a domain. Add your sites' addresses to ACKEE_ALLOW_ORIGIN so their visits are accepted."

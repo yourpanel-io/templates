@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "akaunting",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "companyName": {
+      "type": "string",
+      "title": "Company name",
+      "default": "My Company",
+      "pattern": "^[A-Za-z0-9 .,&'\\-]{1,80}$"
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Admin email",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "maxLength": 200
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "locale": {
+      "type": "string",
+      "title": "Language",
+      "default": "en-GB",
+      "pattern": "^[a-z]{2,3}-[A-Z]{2}$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "akaunting/akaunting:3.3.3",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}
