@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "degoog",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "password": {
+      "type": "string",
+      "title": "Settings password",
+      "description": "Leave empty to have one made.",
+      "x-secret": true,
+      "x-generate": "password",
+      "pattern": "^[A-Za-z0-9!@#%^*_+=.-]*$",
+      "maxLength": 72
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/degoog-org/degoog:1.3.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

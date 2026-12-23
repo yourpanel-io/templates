@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "docling",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "apiKey": {
+      "type": "string",
+      "title": "API key",
+      "description": "Leave empty to have one made.",
+      "x-secret": true,
+      "x-generate": "password",
+      "pattern": "^[A-Za-z0-9!@#%^*_+=.-]*$",
+      "maxLength": 72
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/docling-project/docling-serve-cpu:v1.43.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

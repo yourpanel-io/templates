@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "daptin",
+      "x-serviceName": true,
+      "maxLength": 33
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "daptin/daptin:v0.13.85",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+slug: dailytxt
+name: "DailyTxT"
+description: "Encrypted diary"
+about: "A personal diary with encrypted entries and file attachments, one entry per day."
+version: 1.0.0
+tags: ["Productivity", "Security"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://github.com/PhiTux/DailyTxT" }
+  - { label: "Documentation", url: "https://github.com/PhiTux/DailyTxT#readme" }
+  - { label: "Source code", url: "https://github.com/PhiTux/DailyTxT" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 3 }
+check: { path: "/", status: [200] }
+notes: "Open the address and register your account, then set ALLOW_REGISTRATION=false in the service's environment. The admin panel asks for the admin password from the form."

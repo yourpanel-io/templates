@@ -1,0 +1,14 @@
+slug: dashy
+name: "Dashy"
+description: "Home page dashboard"
+about: "A dashboard of links to your services and tools, with widgets and status checks, set up from the browser or a YAML file."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://dashy.to" }
+  - { label: "Documentation", url: "https://dashy.to/docs" }
+  - { label: "Source code", url: "https://github.com/lissy93/dashy" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the user name and password from the install form, then change the page with the editor and save to disk."

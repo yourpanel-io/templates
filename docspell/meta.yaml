@@ -1,0 +1,14 @@
+slug: docspell
+name: "Docspell"
+description: "Document archive with OCR"
+about: "Scan, upload and search your documents. A web server and a job worker that reads text from files, sharing one Postgres database."
+version: 1.0.0
+tags: ["Documents"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://docspell.org" }
+  - { label: "Documentation", url: "https://docspell.org/docs/" }
+  - { label: "Source code", url: "https://github.com/eikek/docspell" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 10 }
+check: { path: "/api/info/version", status: [200] }
+notes: "Open the address and sign up, using the same name for the collective and the user. Sign-up is open to anyone until you set DOCSPELL_SERVER_BACKEND_SIGNUP_MODE to closed."

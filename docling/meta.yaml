@@ -1,0 +1,14 @@
+slug: docling
+name: "Docling Serve"
+description: "Document conversion API"
+about: "Turns PDF, Office, HTML and image files into Markdown or JSON through an HTTP API with a small web page to try it."
+version: 1.0.0
+tags: ["AI", "Utilities"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.docling.ai" }
+  - { label: "Documentation", url: "https://github.com/docling-project/docling-serve/tree/main/docs" }
+  - { label: "Source code", url: "https://github.com/docling-project/docling-serve" }
+needs: { cpu: "2", memoryMB: 4096, diskGB: 12 }
+check: { path: "/health", status: [200] }
+notes: "Open /ui to try a conversion. Calls need the API key from the install form in the X-Api-Key header."

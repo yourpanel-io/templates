@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dolibarr",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminUser": {
+      "type": "string",
+      "title": "Admin user",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "adminPassword": {
+      "type": "string",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you.",
+      "title": "Admin password"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "dolibarr/dolibarr:24.0.4",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+slug: dokuwiki
+name: "DokuWiki"
+description: "Wiki without a database"
+about: "A wiki that keeps its pages as plain text files, with access control and plugins."
+version: 1.0.0
+tags: ["Documentation"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://www.dokuwiki.org" }
+  - { label: "Documentation", url: "https://www.dokuwiki.org/manual" }
+  - { label: "Source code", url: "https://github.com/dokuwiki/dokuwiki" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 3 }
+check: { path: "/", status: [200, 302] }
+notes: "Open /install.php on the address at once and create the admin account: until you do, anyone can."

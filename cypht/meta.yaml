@@ -1,0 +1,14 @@
+slug: cypht
+name: "Cypht"
+description: "Webmail for several accounts"
+about: "Read and send mail from several IMAP, JMAP and SMTP accounts in one place."
+version: 1.0.0
+tags: ["Communication", "Productivity"]
+license: "LGPL-2.1"
+links:
+  - { label: "Website", url: "https://www.cypht.org" }
+  - { label: "Documentation", url: "https://www.cypht.org/install.html" }
+  - { label: "Source code", url: "https://github.com/cypht-org/cypht" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 3 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the user name and password from the form, then add your mail servers."

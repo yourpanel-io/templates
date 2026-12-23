@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dokuwiki",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "dokuwiki/dokuwiki:2026-07-14d",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

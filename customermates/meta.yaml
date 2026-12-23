@@ -1,0 +1,14 @@
+slug: customermates
+name: "Customermates"
+description: "CRM for small teams"
+about: "Keep contacts, organizations, deals, services and tasks, with a REST API, webhooks and automations."
+version: 1.0.0
+tags: ["Productivity"]
+license: "Sustainable Use License"
+links:
+  - { label: "Website", url: "https://customermates.com" }
+  - { label: "Documentation", url: "https://customermates.com/docs/self-hosting" }
+  - { label: "Source code", url: "https://github.com/customermates/customermates" }
+needs: { cpu: "0.5", memoryMB: 1536, diskGB: 5 }
+check: { path: "/api/v1/openapi", status: [200] }
+notes: "Register at /auth/signup and create a workspace. Without an email service, the confirmation code is printed in the service's logs. Anyone who can reach the address can register a separate workspace."

@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "docspell",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "joexImage": {
+      "type": "string",
+      "title": "Worker image",
+      "default": "ghcr.io/docspell/joex:v0.44.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    },
+    "timezone": {
+      "type": "string",
+      "title": "Time zone",
+      "default": "UTC",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/docspell/restserver:v0.44.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

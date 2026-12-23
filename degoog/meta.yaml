@@ -1,0 +1,14 @@
+slug: degoog
+name: "degoog"
+description: "Search aggregator"
+about: "A search page that asks several search engines at once and merges the results, with extensions and themes."
+version: 1.0.0
+tags: ["Utilities"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://degoog-org.github.io" }
+  - { label: "Documentation", url: "https://degoog-org.github.io/docs/environment-variables.html" }
+  - { label: "Source code", url: "https://github.com/degoog-org/degoog" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Search works right away for anyone with the address. The settings are locked with the password from the install form."

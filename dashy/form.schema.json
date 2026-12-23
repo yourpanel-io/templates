@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dashy",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "username": {
+      "type": "string",
+      "title": "User name",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9._-]+$",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "description": "Leave empty to have one made.",
+      "x-secret": true,
+      "x-generate": "password",
+      "pattern": "^[A-Za-z0-9!@#%^*_+=.-]*$",
+      "maxLength": 72
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "lissy93/dashy:4.10.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

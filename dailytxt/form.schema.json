@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dailytxt",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "description": "For the admin panel. Left empty, one is made for you.",
+      "x-secret": true,
+      "x-generate": "password"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "phitux/dailytxt:2.7.3",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

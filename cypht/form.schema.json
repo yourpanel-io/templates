@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "cypht",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "username": {
+      "type": "string",
+      "title": "User name",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9._@-]+$",
+      "maxLength": 100
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "description": "Left empty, one is made for you.",
+      "x-secret": true,
+      "x-generate": "password"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "cypht/cypht:2.15.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

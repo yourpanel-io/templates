@@ -1,0 +1,14 @@
+slug: docker-registry
+name: "Docker Registry"
+description: "Private container images"
+about: "The CNCF Distribution registry, to store and serve your own container images behind a sign-in."
+version: 1.0.0
+tags: ["Developer", "Storage"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://distribution.github.io/distribution/" }
+  - { label: "Documentation", url: "https://distribution.github.io/distribution/about/configuration/" }
+  - { label: "Source code", url: "https://github.com/distribution/distribution" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 20 }
+check: { path: "/v2/", status: [401] }
+notes: "On first start a password for the user docker is made and written once to the service's log: copy it, then run docker login with the address."

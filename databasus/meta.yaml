@@ -1,0 +1,14 @@
+slug: databasus
+name: "Databasus"
+description: "Database backups"
+about: "Schedules and stores backups of PostgreSQL, MySQL, MariaDB and MongoDB databases, to local disk or remote storage, with notifications."
+version: 1.0.0
+tags: ["Backup", "Database"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://databasus.com" }
+  - { label: "Documentation", url: "https://databasus.com/installation" }
+  - { label: "Source code", url: "https://github.com/databasus/databasus" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 10 }
+check: { path: "/", status: [200] }
+notes: "Open the address straight away and set the admin password, then add your database and a storage for its backups."

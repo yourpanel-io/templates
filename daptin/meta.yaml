@@ -1,0 +1,14 @@
+slug: daptin
+name: "Daptin"
+description: "Backend with a data API"
+about: "A backend server that gives you data tables, a JSON:API, users, permissions and actions without writing server code."
+version: 1.0.0
+tags: ["Developer"]
+license: "LGPL-3.0"
+links:
+  - { label: "Website", url: "https://dapt.in" }
+  - { label: "Documentation", url: "https://github.com/daptin/daptin/wiki" }
+  - { label: "Source code", url: "https://github.com/daptin/daptin" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 3 }
+check: { path: "/ready", status: [200] }
+notes: "Open the address and create the first administrator straight away: until one exists, the server is open to anyone who finds it."
