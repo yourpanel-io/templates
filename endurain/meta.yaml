@@ -1,0 +1,14 @@
+slug: endurain
+name: "Endurain"
+description: "Fitness activity tracking"
+about: "Keep your runs, rides and other workouts, import activity files and follow your progress, with optional Strava and Garmin links."
+version: 1.0.0
+tags: ["Health"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://endurain.com" }
+  - { label: "Documentation", url: "https://docs.endurain.com" }
+  - { label: "Source code", url: "https://github.com/endurain-project/endurain" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 12 }
+check: { path: "/api/v1/about", status: [200] }
+notes: "Copy the setup token from the service's log, then open the address and create the administrator on the onboarding page."

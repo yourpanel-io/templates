@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "domainlocker",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "password": {
+      "type": "string",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you.",
+      "title": "Password"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "lissy93/domain-locker:0.3.13",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

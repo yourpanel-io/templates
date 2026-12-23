@@ -1,0 +1,14 @@
+slug: drawdb
+name: "drawDB"
+description: "Database diagram editor"
+about: "Draw entity relationship diagrams in the browser and export SQL. Diagrams are kept in your browser, not on the server."
+version: 1.0.0
+tags: ["Developer"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.drawdb.app" }
+  - { label: "Documentation", url: "https://drawdb-io.github.io/docs" }
+  - { label: "Source code", url: "https://github.com/drawdb-io/drawdb" }
+needs: { cpu: "0.1", memoryMB: 64, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "There are no accounts. Diagrams are stored in your browser, so export the ones you want to keep."

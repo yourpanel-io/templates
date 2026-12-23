@@ -1,0 +1,13 @@
+slug: dumbpad
+name: "DumbPad"
+description: "Simple notepad"
+about: "A notepad in the browser with automatic saving, several pads and Markdown preview, protected by a PIN."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://dumbware.io" }
+  - { label: "Source code", url: "https://github.com/dumbwareio/DumbPad" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200, 302] }
+notes: "Sign in with the PIN. If you left it empty, it is DUMBPAD_PIN in the service's environment."

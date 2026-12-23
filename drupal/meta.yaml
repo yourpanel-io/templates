@@ -1,0 +1,14 @@
+slug: drupal
+name: "Drupal"
+description: "Content management system"
+about: "Build websites with structured content, roles and modules."
+version: 1.0.0
+tags: ["CMS"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://www.drupal.org" }
+  - { label: "Documentation", url: "https://www.drupal.org/docs" }
+  - { label: "Source code", url: "https://github.com/drupal/drupal" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 6 }
+check: { path: "/", status: [200, 302] }
+notes: "Run the installer on the address at once. When it asks for the database, choose MySQL or MariaDB and enter the name, user and password of the database service; the host is under Advanced options."

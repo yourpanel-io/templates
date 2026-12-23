@@ -1,0 +1,14 @@
+slug: easyappointments
+name: "Easy!Appointments"
+description: "Appointment booking"
+about: "Let customers book appointments online, with providers, services, working plans and calendar sync."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://easyappointments.org" }
+  - { label: "Documentation", url: "https://easyappointments.org/documentation/" }
+  - { label: "Source code", url: "https://github.com/alextselegidis/easyappointments" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 3 }
+check: { path: "/", status: [200, 302, 303, 307] }
+notes: "Open the address straight away: the installation page asks you to make the administrator account."

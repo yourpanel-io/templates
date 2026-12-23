@@ -1,0 +1,14 @@
+slug: element
+name: "Element Web"
+description: "Matrix chat client"
+about: "The web client for Matrix, the open network for encrypted chat. It connects to a homeserver and keeps no data itself."
+version: 1.0.0
+tags: ["Communication"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://element.io" }
+  - { label: "Documentation", url: "https://github.com/element-hq/element-web/blob/develop/docs/install.md" }
+  - { label: "Source code", url: "https://github.com/element-hq/element-web" }
+needs: { cpu: "0.1", memoryMB: 64, diskGB: 1 }
+check: { path: "/config.json", status: [200] }
+notes: "Sign in with a Matrix account. It offers matrix.org by default; choose Edit on the sign-in page to use another homeserver."

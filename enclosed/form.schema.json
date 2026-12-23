@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "enclosed",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "users": {
+      "type": "string",
+      "title": "Users allowed to create notes",
+      "description": "Optional. email:bcryptHash, several separated by commas. Left empty, no sign-in is asked.",
+      "pattern": "^[^\\s\\\"']*$",
+      "maxLength": 1000
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "corentinth/enclosed:1.16.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

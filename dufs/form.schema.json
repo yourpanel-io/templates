@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dufs",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "user": {
+      "type": "string",
+      "title": "User",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[^@|:\\s]+$",
+      "description": "Left empty, a password is made for you. No @, | or colon."
+    },
+    "disk": {
+      "type": "integer",
+      "title": "Disk for files (GB)",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "sigoden/dufs:v0.48.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

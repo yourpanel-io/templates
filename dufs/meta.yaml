@@ -1,0 +1,13 @@
+slug: dufs
+name: "Dufs"
+description: "File server with uploads"
+about: "Browse, upload, search and share files over the web or WebDAV, behind a password."
+version: 1.0.0
+tags: ["Storage"]
+license: "Apache-2.0"
+links:
+  - { label: "Documentation", url: "https://github.com/sigoden/dufs#readme" }
+  - { label: "Source code", url: "https://github.com/sigoden/dufs" }
+needs: { cpu: "0.1", memoryMB: 64, diskGB: 11 }
+check: { path: "/__dufs__/health", status: [200] }
+notes: "Open the address and sign in with the user and password you chose."

@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "etherpad",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[^\\s\\\"'$]*$",
+      "description": "Left empty, a password is made for you."
+    },
+    "userPassword": {
+      "type": "string",
+      "title": "User password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[^\\s\\\"'$]*$",
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "etherpad/etherpad:3.3.30",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

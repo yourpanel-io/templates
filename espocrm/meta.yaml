@@ -1,0 +1,14 @@
+slug: espocrm
+name: "EspoCRM"
+description: "Customer relationship management"
+about: "Keep accounts, contacts, leads and opportunities, with email, calendars and reports."
+version: 1.0.0
+tags: ["CRM"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.espocrm.com" }
+  - { label: "Documentation", url: "https://docs.espocrm.com" }
+  - { label: "Source code", url: "https://github.com/espocrm/espocrm" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 6 }
+check: { path: "/", status: [200] }
+notes: "The first start installs EspoCRM and takes a few minutes. Sign in with the admin user and password you chose."

@@ -1,0 +1,14 @@
+slug: evolutionapi
+name: "Evolution API"
+description: "Messaging integration API"
+about: "An API for connecting WhatsApp and other messaging channels to your own systems, with a web manager."
+version: 1.0.0
+tags: ["Communication"]
+license: "Evolution API License"
+links:
+  - { label: "Website", url: "https://evolutionfoundation.com.br" }
+  - { label: "Documentation", url: "https://doc.evolution-api.com" }
+  - { label: "Source code", url: "https://github.com/evolution-foundation/evolution-api" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/", status: [200] }
+notes: "Open /manager on the address and sign in with the server address and the value of AUTHENTICATION_API_KEY from the environment."

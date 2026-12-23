@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dumbpad",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "pin": {
+      "type": "string",
+      "title": "PIN",
+      "x-secret": true,
+      "pattern": "^([0-9]{4,10})?$",
+      "maxLength": 10,
+      "description": "4 to 10 digits. Left empty, a 10 digit PIN is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "dumbwareio/dumbpad:1.0.5",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

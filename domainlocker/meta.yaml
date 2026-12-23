@@ -1,0 +1,14 @@
+slug: domainlocker
+name: "Domain Locker"
+description: "Domain portfolio tracking"
+about: "Keep track of your domain names, their expiry dates, records and changes."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://domain-locker.com" }
+  - { label: "Documentation", url: "https://domain-locker.com/about" }
+  - { label: "Source code", url: "https://github.com/Lissy93/domain-locker" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 2 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address and enter the password you chose."

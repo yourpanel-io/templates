@@ -1,0 +1,14 @@
+slug: domainmod
+name: "DomainMOD"
+description: "Domain and asset records"
+about: "Keep records of domains, SSL certificates, registrar accounts and renewal costs."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://domainmod.org" }
+  - { label: "Documentation", url: "https://domainmod.org/docs/" }
+  - { label: "Source code", url: "https://github.com/domainmod/domainmod" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 3 }
+check: { path: "/manifest.php", status: [200] }
+notes: "Open the address and run the installer at once to choose the administrator's username and password: until you do, anyone can."

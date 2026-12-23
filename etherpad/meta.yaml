@@ -1,0 +1,14 @@
+slug: etherpad
+name: "Etherpad"
+description: "Collaborative text editor"
+about: "Write documents together in real time in the browser, with each author's text shown in their colour."
+version: 1.0.0
+tags: ["Productivity"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://etherpad.org" }
+  - { label: "Documentation", url: "https://docs.etherpad.org" }
+  - { label: "Source code", url: "https://github.com/ether/etherpad" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 3 }
+check: { path: "/health", status: [200] }
+notes: "Sign in as user with the user password, or as admin with the admin password to reach /admin. Both are in the service's environment if you left them empty."

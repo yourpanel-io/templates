@@ -1,0 +1,14 @@
+slug: enclosed
+name: "Enclosed"
+description: "Private notes and file sharing"
+about: "Send end-to-end encrypted notes and files through links that expire or are deleted once read."
+version: 1.0.0
+tags: ["Security"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://enclosed.cc" }
+  - { label: "Documentation", url: "https://docs.enclosed.cc" }
+  - { label: "Source code", url: "https://github.com/CorentinTh/enclosed" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Anyone with the address can create notes. To require a sign-in, fill the users field (email:bcrypt hash) when installing, or set AUTHENTICATION_USERS and PUBLIC_IS_AUTHENTICATION_REQUIRED=true later."
