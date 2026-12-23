@@ -1,0 +1,14 @@
+slug: automatisch
+name: "Automatisch"
+description: "Workflow automation"
+about: "Connect services and automate repeated tasks with flows that start on a schedule or a webhook. Flows and connections are kept in Postgres, with a separate worker running them."
+version: 1.0.0
+tags: ["Automation"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://automatisch.io" }
+  - { label: "Documentation", url: "https://automatisch.io/docs" }
+  - { label: "Source code", url: "https://github.com/automatisch/automatisch" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 5 }
+check: { path: "/healthcheck", status: [200] }
+notes: "Open /installation on the address and create the admin account."

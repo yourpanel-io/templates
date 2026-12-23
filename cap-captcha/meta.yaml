@@ -1,0 +1,14 @@
+slug: cap-captcha
+name: "Cap CAPTCHA"
+description: "Proof-of-work CAPTCHA"
+about: "A self-hosted alternative to reCAPTCHA and hCaptcha that uses proof of work, with a dashboard for site keys."
+version: 1.0.0
+tags: ["Security"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://trycap.dev" }
+  - { label: "Documentation", url: "https://trycap.dev/guide/" }
+  - { label: "Source code", url: "https://github.com/tiagozip/cap" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/health", status: [200] }
+notes: "Sign in to the dashboard with the admin key from the form or the service environment (ADMIN_KEY), then create a site key."

@@ -1,0 +1,14 @@
+slug: appsmith
+name: "Appsmith"
+description: "Internal tools builder"
+about: "Build admin panels, dashboards and internal tools on top of your databases and APIs."
+version: 1.0.0
+tags: ["Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://www.appsmith.com" }
+  - { label: "Documentation", url: "https://docs.appsmith.com" }
+  - { label: "Source code", url: "https://github.com/appsmithorg/appsmith" }
+needs: { cpu: "1", memoryMB: 3072, diskGB: 10 }
+check: { path: "/api/v1/health", status: [200] }
+notes: "The first start takes several minutes. Open the address and create the admin account on the first page."

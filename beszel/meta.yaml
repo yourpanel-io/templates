@@ -1,0 +1,14 @@
+slug: beszel
+name: "Beszel"
+description: "Server monitoring"
+about: "A lightweight monitoring hub with history, container statistics and alerts. Small agents on your servers report to it."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://beszel.dev" }
+  - { label: "Documentation", url: "https://beszel.dev/guide/getting-started" }
+  - { label: "Source code", url: "https://github.com/henrygd/beszel" }
+needs: { cpu: "0.25", memoryMB: 128, diskGB: 2 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address straight away and create the admin account, then add your servers and install the agent on each."

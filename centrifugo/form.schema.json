@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "centrifugo",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "pattern": "^\\S*$",
+      "maxLength": 100,
+      "description": "Left empty, one is made for you."
+    },
+    "allowedOrigins": {
+      "type": "string",
+      "title": "Allowed origins",
+      "default": "",
+      "description": "Sites whose browsers may connect, separated by spaces, for example https://app.example.com.",
+      "pattern": "^[^\\n\\r\"']*$",
+      "maxLength": 500
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "centrifugo/centrifugo:v6.10.6",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

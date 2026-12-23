@@ -1,0 +1,14 @@
+slug: changerawr
+name: "Changerawr"
+description: "Changelog publishing"
+about: "Write and publish changelogs for your projects, with a public page, an embeddable widget and an API."
+version: 1.0.0
+tags: ["Productivity", "Developer"]
+license: "LicenseRef-Changerawr"
+links:
+  - { label: "Website", url: "https://github.com/changerawr/changerawr" }
+  - { label: "Documentation", url: "https://github.com/changerawr/changerawr#readme" }
+  - { label: "Source code", url: "https://github.com/changerawr/changerawr" }
+needs: { cpu: "0.5", memoryMB: 2048, diskGB: 5 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address soon after installing and follow the setup, which creates the admin account. The licence lets you use it in a business but not sell it or charge for access."

@@ -1,0 +1,14 @@
+slug: blinko
+name: "Blinko"
+description: "Notes and quick ideas"
+about: "Capture short notes and longer documents in one place, organise them with tags, and search them with an optional AI model."
+version: 1.0.0
+tags: ["Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://blinko.space" }
+  - { label: "Documentation", url: "https://docs.blinko.space" }
+  - { label: "Source code", url: "https://github.com/blinkospace/blinko" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/", status: [200] }
+notes: "Open the address straight away and create the first account: it becomes the admin."

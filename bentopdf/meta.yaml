@@ -1,0 +1,14 @@
+slug: bentopdf
+name: "BentoPDF"
+description: "PDF tools in the browser"
+about: "Merge, split, compress, convert and edit PDF files. The work happens in your own browser, so files are not uploaded to the server."
+version: 1.0.0
+tags: ["Utilities"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://bentopdf.com" }
+  - { label: "Documentation", url: "https://bentopdf.com/docs/" }
+  - { label: "Source code", url: "https://github.com/alam00000/bentopdf" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and choose a tool. There are no accounts: anyone who has the address can use the tools."

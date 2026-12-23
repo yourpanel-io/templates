@@ -1,0 +1,14 @@
+slug: bytestash
+name: "ByteStash"
+description: "Code snippet storage"
+about: "Keep code snippets in one place, with categories, search, sharing links and an API."
+version: 1.0.0
+tags: ["Developer"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://github.com/jordan-dalby/ByteStash" }
+  - { label: "Documentation", url: "https://github.com/jordan-dalby/ByteStash/wiki" }
+  - { label: "Source code", url: "https://github.com/jordan-dalby/ByteStash" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Open the address soon after installing and create the first account. Registration closes after it; turn on ALLOW_NEW_ACCOUNTS to let others sign up."

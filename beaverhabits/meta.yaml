@@ -1,0 +1,13 @@
+slug: beaverhabits
+name: "Beaver Habits"
+description: "Habit tracker"
+about: "A small habit tracker without goals: tick off what you did each day and look back over time."
+version: 1.0.0
+tags: ["Productivity"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Documentation", url: "https://github.com/daya0576/beaverhabits/wiki" }
+  - { label: "Source code", url: "https://github.com/daya0576/beaverhabits" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 1 }
+check: { path: "/login", status: [200] }
+notes: "Open the address straight away and register: only one account can be made. Raise MAX_USER_COUNT on the Environment tab to let more people in."

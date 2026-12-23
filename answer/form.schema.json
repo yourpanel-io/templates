@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "answer",
+      "x-serviceName": true,
+      "maxLength": 30
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Sign-in email",
+      "pattern": "^[^@\\s\\\"']+@[^@\\s\\\"']+\\.[^@\\s\\\"']+$",
+      "description": "Enter an email address."
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[A-Za-z0-9._~-]+$",
+      "description": "Left empty, a password is made for you.",
+      "maxLength": 32
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "apache/answer:2.0.4",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+slug: botpress
+name: "Botpress"
+description: "Chatbot builder"
+about: "Design chatbots with a visual flow editor and connect them to messaging channels. This is the self-hosted v12 series."
+version: 1.0.0
+tags: ["AI", "Communication"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://v12.botpress.com" }
+  - { label: "Documentation", url: "https://v12.botpress.com" }
+  - { label: "Source code", url: "https://github.com/botpress/v12" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 10 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address straight away and register the first account: it becomes the super admin."

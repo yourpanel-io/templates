@@ -1,0 +1,14 @@
+slug: bugsink
+name: "Bugsink"
+description: "Error tracking"
+about: "Error tracking that works with Sentry SDKs: point your applications at it and see their errors and stack traces."
+version: 1.0.0
+tags: ["Monitoring", "Developer"]
+license: "PolyForm-Shield-1.0.0"
+links:
+  - { label: "Website", url: "https://www.bugsink.com" }
+  - { label: "Documentation", url: "https://www.bugsink.com/docs/" }
+  - { label: "Source code", url: "https://github.com/bugsink/bugsink" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 5 }
+check: { path: "/accounts/login/", status: [200] }
+notes: "Sign in with the email address you entered and the admin password from the form or the service environment (CREATE_SUPERUSER), then change it."

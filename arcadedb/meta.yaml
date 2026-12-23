@@ -1,0 +1,14 @@
+slug: arcadedb
+name: "ArcadeDB"
+description: "Multi-model database"
+about: "One database engine for graphs, documents, key-value and vector data, with a web studio."
+version: 1.0.0
+tags: ["Developer", "Storage"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://arcadedb.com" }
+  - { label: "Documentation", url: "https://docs.arcadedb.com" }
+  - { label: "Source code", url: "https://github.com/ArcadeData/arcadedb" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 10 }
+check: { path: "/", status: [200] }
+notes: "Sign in to the studio as root with the password you chose. Only the HTTP interface is given an address."

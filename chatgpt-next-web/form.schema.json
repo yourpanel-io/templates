@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "chatgpt-next-web",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "accessPassword": {
+      "type": "string",
+      "title": "Access password",
+      "x-secret": true,
+      "x-generate": "password",
+      "pattern": "^[^\\s,]*$",
+      "maxLength": 100,
+      "description": "Left empty, one is made for you."
+    },
+    "openaiApiKey": {
+      "type": "string",
+      "title": "OpenAI API key",
+      "default": "",
+      "x-secret": true,
+      "pattern": "^\\S*$",
+      "maxLength": 300
+    },
+    "openaiBaseUrl": {
+      "type": "string",
+      "title": "OpenAI API address",
+      "default": "",
+      "x-advanced": true,
+      "description": "Only for a compatible service other than OpenAI.",
+      "pattern": "^(https?://\\S+)?$",
+      "maxLength": 300
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "yidadaa/chatgpt-next-web:v2.16.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+slug: argus
+name: "Argus"
+description: "New release notifications"
+about: "Watches GitHub, container registries and web pages for new versions of software, then notifies you or calls a webhook."
+version: 1.0.0
+tags: ["Monitoring", "Notifications"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://release-argus.io" }
+  - { label: "Documentation", url: "https://release-argus.io/docs/" }
+  - { label: "Source code", url: "https://github.com/release-argus/Argus" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/api/v1/healthcheck", status: [200] }
+notes: "The password of the admin account is printed once in the service's log on the first start. Sign in as admin and change it."

@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "bricktracker",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "gitea.baerentsen.space/frederikbaerentsen/bricktracker:1.5.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

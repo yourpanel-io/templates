@@ -1,0 +1,14 @@
+slug: apprise-api
+name: "Apprise API"
+description: "Notification gateway"
+about: "One HTTP address that sends your notifications on to email, chat, push and many other services."
+version: 1.0.0
+tags: ["Notifications"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://appriseit.com" }
+  - { label: "Documentation", url: "https://github.com/caronc/apprise-api#readme" }
+  - { label: "Source code", url: "https://github.com/caronc/apprise-api" }
+needs: { cpu: "0.1", memoryMB: 256, diskGB: 2 }
+check: { path: "/status", status: [200, 401] }
+notes: "Sign in as admin with the password you chose, then save your notification addresses under a configuration key."

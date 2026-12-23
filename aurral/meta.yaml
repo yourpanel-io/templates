@@ -1,0 +1,14 @@
+slug: aurral
+name: "Aurral"
+description: "Music discovery and library"
+about: "Discover new music, import playlists and keep your own music library, with or without Lidarr."
+version: 1.0.0
+tags: ["Media"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://aurral.org" }
+  - { label: "Documentation", url: "https://docs.aurral.org" }
+  - { label: "Source code", url: "https://github.com/lklynet/aurral" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 22 }
+check: { path: "/", status: [200] }
+notes: "Open the address straight after installing and create the admin account, choosing a local account to keep sign-in on this server."

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "bentopdf",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "bentopdfteam/bentopdf:v2.8.12",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

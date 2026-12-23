@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "cap-captcha",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminKey": {
+      "type": "string",
+      "title": "Admin key",
+      "x-secret": true,
+      "x-generate": "password",
+      "pattern": "^(\\S{12,})?$",
+      "maxLength": 100,
+      "description": "The dashboard password, at least 12 characters. Left empty, one is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "tiago2/cap:4.1.5",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

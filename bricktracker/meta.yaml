@@ -1,0 +1,14 @@
+slug: bricktracker
+name: "BrickTracker"
+description: "LEGO collection tracker"
+about: "Keep track of your LEGO sets, parts and minifigures, with data from Rebrickable."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://bricktracker.baerentsen.space" }
+  - { label: "Documentation", url: "https://gitea.baerentsen.space/FrederikBaerentsen/BrickTracker/src/branch/master/docs" }
+  - { label: "Source code", url: "https://gitea.baerentsen.space/FrederikBaerentsen/BrickTracker" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 5 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the password you chose, or the one in BK_AUTHENTICATION_PASSWORD on the Environment tab, before making changes; viewing does not need it. Add a free Rebrickable API key as BK_REBRICKABLE_API_KEY, then load the themes and sets from the admin page."

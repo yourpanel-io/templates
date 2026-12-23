@@ -1,0 +1,14 @@
+slug: bambuddy
+name: "Bambuddy"
+description: "Bambu Lab printer management"
+about: "Monitor and control Bambu Lab 3D printers in LAN mode, keep a print archive and manage filament, without a cloud service."
+version: 1.0.0
+tags: ["Utilities", "Monitoring"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://bambuddy.cool" }
+  - { label: "Documentation", url: "https://wiki.bambuddy.cool" }
+  - { label: "Source code", url: "https://github.com/maziggy/bambuddy" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 11 }
+check: { path: "/health", status: [200] }
+notes: "Sign in as admin with the password in BAMBUDDY_ADMIN_PASSWORD on the Environment tab, then change it. Add printers by IP address: the server must be able to reach them, and they are not discovered automatically."

@@ -1,0 +1,13 @@
+slug: blackcandy
+name: "Black Candy"
+description: "Music streaming server"
+about: "Stream your own music collection from a web player or the mobile apps."
+version: 1.0.0
+tags: ["Media"]
+license: "MIT"
+links:
+  - { label: "Documentation", url: "https://github.com/blackcandy-org/blackcandy#readme" }
+  - { label: "Source code", url: "https://github.com/blackcandy-org/blackcandy" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 12 }
+check: { path: "/up", status: [200] }
+notes: "Sign in as admin@admin.com with the password foobar, then change the email and password straight away. Put music files under /media_data."

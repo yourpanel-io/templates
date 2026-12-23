@@ -1,0 +1,14 @@
+slug: chartdb
+name: "ChartDB"
+description: "Database diagram editor"
+about: "Draw and explore database diagrams. Diagrams are kept in your browser, not on the server."
+version: 1.0.0
+tags: ["Database", "Developer"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://chartdb.io" }
+  - { label: "Documentation", url: "https://docs.chartdb.io" }
+  - { label: "Source code", url: "https://github.com/chartdb/chartdb" }
+needs: { cpu: "0.1", memoryMB: 64, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and import your schema or start an empty diagram."

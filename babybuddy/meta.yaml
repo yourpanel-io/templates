@@ -1,0 +1,14 @@
+slug: babybuddy
+name: "Baby Buddy"
+description: "Baby care tracking"
+about: "Record feedings, sleep, nappy changes and growth so that caregivers can see the patterns."
+version: 1.0.0
+tags: ["Health"]
+license: "BSD-2-Clause"
+links:
+  - { label: "Website", url: "https://docs.baby-buddy.net" }
+  - { label: "Documentation", url: "https://docs.baby-buddy.net" }
+  - { label: "Source code", url: "https://github.com/babybuddy/babybuddy" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/login/", status: [200] }
+notes: "Sign in with admin and the password admin, then change the password straight away in the user menu."

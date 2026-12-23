@@ -1,0 +1,14 @@
+slug: archivebox
+name: "ArchiveBox"
+description: "Web page archiving"
+about: "Save web pages as HTML, PDF, screenshots and more, and read them later even when the originals are gone."
+version: 1.0.0
+tags: ["Productivity", "Storage"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://archivebox.io" }
+  - { label: "Documentation", url: "https://github.com/ArchiveBox/ArchiveBox/wiki" }
+  - { label: "Source code", url: "https://github.com/ArchiveBox/ArchiveBox" }
+needs: { cpu: "0.5", memoryMB: 1536, diskGB: 20 }
+check: { path: "/health/", status: [200] }
+notes: "Sign in at /admin/ as admin with the password you chose."

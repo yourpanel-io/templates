@@ -1,0 +1,14 @@
+slug: calibre-web-automated
+name: "Calibre-Web Automated"
+description: "E-book library with automatic import"
+about: "Calibre-Web with an ingest folder that imports and converts books on its own, and a library it sets up for you."
+version: 1.0.0
+tags: ["Media"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://github.com/crocodilestick/Calibre-Web-Automated" }
+  - { label: "Documentation", url: "https://github.com/crocodilestick/Calibre-Web-Automated/wiki" }
+  - { label: "Source code", url: "https://github.com/crocodilestick/Calibre-Web-Automated" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 13 }
+check: { path: "/login", status: [200] }
+notes: "Sign in as admin with password admin123 and change it at once. Upload books in the web page to add them to the library."

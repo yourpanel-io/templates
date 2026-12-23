@@ -1,0 +1,14 @@
+slug: chatgpt-next-web
+name: "NextChat"
+description: "Chat interface for language models"
+about: "A web chat interface for OpenAI and other model providers, formerly ChatGPT Next Web."
+version: 1.0.0
+tags: ["AI"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://nextchat.club" }
+  - { label: "Documentation", url: "https://github.com/ChatGPTNextWeb/NextChat#readme" }
+  - { label: "Source code", url: "https://github.com/ChatGPTNextWeb/NextChat" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and enter the access password from the form or the service environment (CODE). Without an API key in the form, add your own in the settings."

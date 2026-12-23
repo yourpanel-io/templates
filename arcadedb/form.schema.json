@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "arcadedb",
+      "x-serviceName": true,
+      "maxLength": 30
+    },
+    "rootPassword": {
+      "type": "string",
+      "title": "Root password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[A-Za-z0-9._~-]+$",
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "arcadedata/arcadedb:26.12.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

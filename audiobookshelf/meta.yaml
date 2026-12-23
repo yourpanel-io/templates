@@ -1,0 +1,14 @@
+slug: audiobookshelf
+name: "Audiobookshelf"
+description: "Audiobooks and podcasts"
+about: "A server for your audiobooks and podcasts, with progress kept across devices."
+version: 1.0.0
+tags: ["Media"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://www.audiobookshelf.org" }
+  - { label: "Documentation", url: "https://www.audiobookshelf.org/docs" }
+  - { label: "Source code", url: "https://github.com/advplyr/audiobookshelf" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 32 }
+check: { path: "/healthcheck", status: [200] }
+notes: "Open the address and create the root user. Then make a library that points at /audiobooks or /podcasts."

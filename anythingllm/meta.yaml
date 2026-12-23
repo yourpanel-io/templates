@@ -1,0 +1,14 @@
+slug: anythingllm
+name: "AnythingLLM"
+description: "Chat with your documents"
+about: "Chat with your own documents and run agents against the language model of your choice, hosted or local."
+version: 1.0.0
+tags: ["AI"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://anythingllm.com" }
+  - { label: "Documentation", url: "https://docs.anythingllm.com" }
+  - { label: "Source code", url: "https://github.com/Mintplex-Labs/anything-llm" }
+needs: { cpu: "0.5", memoryMB: 2048, diskGB: 10 }
+check: { path: "/api/ping", status: [200] }
+notes: "Sign in with the password you chose (it is also in the service's environment as AUTH_TOKEN), then pick a model provider. Scraping web pages may need a capability the container is not given."

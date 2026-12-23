@@ -1,0 +1,14 @@
+slug: calagopus
+name: "Calagopus"
+description: "Game server management panel"
+about: "A web panel for managing game servers. The servers themselves run on separate machines with the Wings daemon."
+version: 1.0.0
+tags: ["Utilities"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://calagopus.com" }
+  - { label: "Documentation", url: "https://calagopus.com/docs" }
+  - { label: "Source code", url: "https://github.com/calagopus/panel" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 6 }
+check: { path: "/", status: [200] }
+notes: "Open the address soon after installing and complete the setup, which creates the admin account. Then add a node running Wings to host game servers."

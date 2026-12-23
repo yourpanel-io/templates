@@ -1,0 +1,14 @@
+slug: autobrr
+name: "autobrr"
+description: "Download automation"
+about: "Watches torrent and Usenet indexers for releases that match your filters and sends them to your download client."
+version: 1.0.0
+tags: ["Automation", "Media"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://autobrr.com" }
+  - { label: "Documentation", url: "https://autobrr.com/introduction" }
+  - { label: "Source code", url: "https://github.com/autobrr/autobrr" }
+needs: { cpu: "0.1", memoryMB: 256, diskGB: 1 }
+check: { path: "/api/healthz/liveness", status: [200] }
+notes: "Open the address straight after installing and create the account on the first page."

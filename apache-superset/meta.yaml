@@ -1,0 +1,14 @@
+slug: apache-superset
+name: "Apache Superset"
+description: "Dashboards and data exploration"
+about: "Explore data with SQL and charts, and build dashboards over your databases."
+version: 1.0.0
+tags: ["Analytics"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://superset.apache.org" }
+  - { label: "Documentation", url: "https://superset.apache.org/docs/intro" }
+  - { label: "Source code", url: "https://github.com/apache/superset" }
+needs: { cpu: "0.5", memoryMB: 1536, diskGB: 5 }
+check: { path: "/health", status: [200] }
+notes: "Sign in as admin with the password you chose. The first start takes a few minutes. Drivers for other databases than Postgres have to be added to the image."

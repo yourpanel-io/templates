@@ -1,0 +1,14 @@
+slug: authentik
+name: "authentik"
+description: "Identity provider and single sign-on"
+about: "An identity provider with single sign-on over OAuth2, OpenID Connect, SAML, LDAP and proxying."
+version: 1.0.0
+tags: ["Security"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://goauthentik.io" }
+  - { label: "Documentation", url: "https://docs.goauthentik.io" }
+  - { label: "Source code", url: "https://github.com/goauthentik/authentik" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 7 }
+check: { path: "/-/health/live/", status: [200] }
+notes: "Sign in as akadmin with the password you chose. The first start takes a few minutes while the database is prepared."

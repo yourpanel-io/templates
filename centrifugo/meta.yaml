@@ -1,0 +1,14 @@
+slug: centrifugo
+name: "Centrifugo"
+description: "Real-time messaging server"
+about: "Push messages to connected clients over WebSocket, SSE and other transports, published through an HTTP or gRPC API."
+version: 1.0.0
+tags: ["Developer", "Communication"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://centrifugal.dev" }
+  - { label: "Documentation", url: "https://centrifugal.dev/docs/getting-started/introduction" }
+  - { label: "Source code", url: "https://github.com/centrifugal/centrifugo" }
+needs: { cpu: "0.25", memoryMB: 128, diskGB: 1 }
+check: { path: "/health", status: [200] }
+notes: "Sign in to the admin page with the password from the form or the service environment (CENTRIFUGO_ADMIN_PASSWORD). The token secret and API key your application needs are there too."

@@ -1,0 +1,14 @@
+slug: answer
+name: "Answer"
+description: "Question and answer community"
+about: "A question and answer platform for communities, product support and team knowledge."
+version: 1.0.0
+tags: ["Communication", "Documentation"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://answer.apache.org" }
+  - { label: "Documentation", url: "https://answer.apache.org/docs" }
+  - { label: "Source code", url: "https://github.com/apache/answer" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 5 }
+check: { path: "/healthz", status: [200] }
+notes: "Sign in with the email and password you chose. Outgoing mail is set up in the admin settings."

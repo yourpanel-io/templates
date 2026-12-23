@@ -1,0 +1,14 @@
+slug: bytebase
+name: "Bytebase"
+description: "Database change management"
+about: "Review, approve and roll out schema and data changes to your databases, with a SQL editor and access control."
+version: 1.0.0
+tags: ["Database", "Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.bytebase.com" }
+  - { label: "Documentation", url: "https://docs.bytebase.com" }
+  - { label: "Source code", url: "https://github.com/bytebase/bytebase" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 6 }
+check: { path: "/healthz", status: [200] }
+notes: "Open the address soon after installing and create the first account: it becomes the admin. Then set the external URL in the workspace settings to this address."

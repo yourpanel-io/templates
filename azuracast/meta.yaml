@@ -1,0 +1,14 @@
+slug: azuracast
+name: "AzuraCast"
+description: "Web radio station management"
+about: "Run internet radio stations with media libraries, playlists, live DJs and listener statistics. Listeners are served through the same web address."
+version: 1.0.0
+tags: ["Media"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.azuracast.com" }
+  - { label: "Documentation", url: "https://www.azuracast.com/docs/" }
+  - { label: "Source code", url: "https://github.com/AzuraCast/AzuraCast" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 30 }
+check: { path: "/api/status", status: [200] }
+notes: "Open the address and create the administrator account on the first page. Only the web port is published, so live DJ connections on separate ports are not reachable from outside."

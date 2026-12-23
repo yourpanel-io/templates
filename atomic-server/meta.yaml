@@ -1,0 +1,14 @@
+slug: atomic-server
+name: "Atomic Server"
+description: "Database, documents and tables"
+about: "A headless content database with a web interface for documents, tables and linked data."
+version: 1.0.0
+tags: ["CMS", "Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://atomicserver.eu" }
+  - { label: "Documentation", url: "https://docs.atomicdata.dev" }
+  - { label: "Source code", url: "https://github.com/ontola/atomic-server" }
+needs: { cpu: "0.1", memoryMB: 256, diskGB: 5 }
+check: { path: "/", status: [200] }
+notes: "Open /setup on the address straight after installing to create the first user: whoever gets there first owns the server."

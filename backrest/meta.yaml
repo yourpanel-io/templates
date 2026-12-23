@@ -1,0 +1,14 @@
+slug: backrest
+name: "Backrest"
+description: "Restic backups with a web interface"
+about: "Schedule restic backups to local, S3, SFTP and other repositories, browse snapshots and restore files."
+version: 1.0.0
+tags: ["Backup"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://garethgeorge.github.io/backrest/" }
+  - { label: "Documentation", url: "https://garethgeorge.github.io/backrest/" }
+  - { label: "Source code", url: "https://github.com/garethgeorge/backrest" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 12 }
+check: { path: "/", status: [200] }
+notes: "Open the address straight away and create the username and password on the first page. Files to back up go under /userdata."
