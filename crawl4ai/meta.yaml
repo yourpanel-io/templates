@@ -1,0 +1,14 @@
+slug: crawl4ai
+name: "Crawl4AI"
+description: "Web crawler API for AI"
+about: "A server that loads pages in a headless browser and returns Markdown or structured data, with an API, a playground and a dashboard."
+version: 1.0.0
+tags: ["AI", "Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://crawl4ai.com" }
+  - { label: "Documentation", url: "https://docs.crawl4ai.com/core/self-hosting/" }
+  - { label: "Source code", url: "https://github.com/unclecode/crawl4ai" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 4 }
+check: { path: "/health", status: [200] }
+notes: "Send the token from the form as a Bearer token. The dashboard is at /dashboard and the playground at /playground; both ask for the same token."

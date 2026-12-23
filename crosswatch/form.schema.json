@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "crosswatch",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "timezone": {
+      "type": "string",
+      "title": "Time zone",
+      "default": "UTC",
+      "description": "For schedules, for example Europe/Berlin.",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/cenodude/crosswatch:0.17.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

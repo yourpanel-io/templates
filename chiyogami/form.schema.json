@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "chiyogami",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/rhee876527/chiyogami:1.5.7",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

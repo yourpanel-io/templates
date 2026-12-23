@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "clickhouse",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminUser": {
+      "type": "string",
+      "title": "Database user",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Database password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "clickhouse/clickhouse-server:26.12.4.14",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

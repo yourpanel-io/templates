@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "crawl4ai",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "apiToken": {
+      "type": "string",
+      "title": "API token",
+      "description": "Left empty, one is made for you.",
+      "x-secret": true,
+      "x-generate": "password"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "unclecode/crawl4ai:0.9.6",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

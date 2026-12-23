@@ -1,0 +1,12 @@
+slug: chiyogami
+name: "Chiyogami"
+description: "Pastebin with encryption"
+about: "A small pastebin with expiry, private and encrypted pastes, user accounts and an API."
+version: 1.0.0
+tags: ["Productivity", "Developer"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Source code", url: "https://github.com/rhee876527/chiyogami" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address to start pasting. Anyone who can reach it can create pastes; register an account to manage your own."

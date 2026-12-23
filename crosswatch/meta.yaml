@@ -1,0 +1,14 @@
+slug: crosswatch
+name: "CrossWatch"
+description: "Sync watch history between media apps"
+about: "Keeps watchlists, ratings and watch history in step between Plex, Jellyfin, Emby, Trakt, SIMKL, AniList and more."
+version: 1.0.0
+tags: ["Media", "Automation"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://wiki.crosswatch.app" }
+  - { label: "Documentation", url: "https://wiki.crosswatch.app" }
+  - { label: "Source code", url: "https://github.com/cenodude/CrossWatch" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 2 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address right away and create the sign-in account, then connect your media services."

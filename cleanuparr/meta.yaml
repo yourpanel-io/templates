@@ -1,0 +1,13 @@
+slug: cleanuparr
+name: "Cleanuparr"
+description: "Download queue cleanup"
+about: "Removes stalled, blocked and malicious downloads for Sonarr, Radarr and similar apps, and searches for replacements."
+version: 1.0.0
+tags: ["Media", "Automation"]
+license: "GPL-3.0"
+links:
+  - { label: "Documentation", url: "https://cleanuparr.github.io/Cleanuparr/" }
+  - { label: "Source code", url: "https://github.com/Cleanuparr/Cleanuparr" }
+needs: { cpu: "0.2", memoryMB: 256, diskGB: 2 }
+check: { path: "/health", status: [200] }
+notes: "Open the address at once and create the account on the first page, then add your download clients and the apps that use them."

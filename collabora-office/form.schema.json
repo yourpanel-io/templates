@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "collabora-office",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "wopiHost": {
+      "type": "string",
+      "title": "Address of the app that holds the files",
+      "description": "Such as https://cloud.example.com:443. Left empty, the first app to connect is accepted.",
+      "pattern": "^(https?://[^\\s]+)?$",
+      "maxLength": 300
+    },
+    "adminUser": {
+      "type": "string",
+      "title": "Admin user",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "collabora/code:26.04.7.1.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

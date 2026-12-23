@@ -1,0 +1,14 @@
+slug: copyparty
+name: "copyparty"
+description: "File server with resumable uploads"
+about: "Upload, download and manage files from any browser, with resumable uploads, thumbnails and WebDAV."
+version: 1.0.0
+tags: ["Storage"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://copyparty.eu" }
+  - { label: "Documentation", url: "https://github.com/9001/copyparty#readme" }
+  - { label: "Source code", url: "https://github.com/9001/copyparty" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 21 }
+check: { path: "/", status: [200, 403] }
+notes: "Open the address and sign in with the password from the form. It is also in ADMIN_PASSWORD in the service's environment."

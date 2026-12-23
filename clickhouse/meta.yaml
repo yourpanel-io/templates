@@ -1,0 +1,14 @@
+slug: clickhouse
+name: "ClickHouse"
+description: "Analytics database"
+about: "A column database for fast analytical queries, reached over its HTTP interface and built-in query page."
+version: 1.0.0
+tags: ["Database", "Analytics"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://clickhouse.com" }
+  - { label: "Documentation", url: "https://clickhouse.com/docs" }
+  - { label: "Source code", url: "https://github.com/ClickHouse/ClickHouse" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 21 }
+check: { path: "/ping", status: [200] }
+notes: "Open /play on the address and sign in with the user and password of this service's form (shown in its environment)."

@@ -1,0 +1,14 @@
+slug: clerq
+name: "Clerq"
+description: "Invoicing and time tracking"
+about: "Back office for freelancers and small studios: clients, projects, time, invoices and expenses."
+version: 1.0.0
+tags: ["Finance", "Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://useclerq.net" }
+  - { label: "Documentation", url: "https://useclerq.net/docs" }
+  - { label: "Source code", url: "https://github.com/PunterDigital/clerq" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 3 }
+check: { path: "/sign-up", status: [200] }
+notes: "Open the address and create your account. Sign-up stays open to anyone who can reach the address."

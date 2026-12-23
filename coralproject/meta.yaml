@@ -1,0 +1,14 @@
+slug: coralproject
+name: "Coral"
+description: "Commenting platform for websites"
+about: "Comments for news sites and blogs, with moderation tools and single sign-on."
+version: 1.0.0
+tags: ["Communication"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://coralproject.net" }
+  - { label: "Documentation", url: "https://docs.coralproject.net" }
+  - { label: "Source code", url: "https://github.com/coralproject/talk" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 6 }
+check: { path: "/api/health", status: [200] }
+notes: "Open /admin/install on the address to create the administrator account and name your site, before anyone else does."

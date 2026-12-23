@@ -1,0 +1,14 @@
+slug: collabora-office
+name: "Collabora Online"
+description: "Office documents in the browser"
+about: "The document editing server used by Nextcloud and other WOPI apps to open text, spreadsheet and slide files. It has no file list of its own."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MPL-2.0"
+links:
+  - { label: "Website", url: "https://www.collaboraonline.com" }
+  - { label: "Documentation", url: "https://sdk.collaboraonline.com" }
+  - { label: "Source code", url: "https://github.com/CollaboraOnline/online" }
+needs: { cpu: "1", memoryMB: 1024, diskGB: 3 }
+check: { path: "/hosting/discovery", status: [200] }
+notes: "Enter this address as the Collabora server in the app that holds your files. The admin console is at /browser/dist/admin/admin.html with the admin user and password you chose."

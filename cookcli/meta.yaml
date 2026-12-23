@@ -1,0 +1,14 @@
+slug: cookcli
+name: "CookCLI"
+description: "Cooklang recipe web server"
+about: "Browse, scale and edit a collection of Cooklang recipe files in the browser, with shopping lists."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://cooklang.org/cli/" }
+  - { label: "Documentation", url: "https://github.com/cooklang/cookcli/blob/main/docs/server.md" }
+  - { label: "Source code", url: "https://github.com/cooklang/cookcli" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Visitors can read the recipes; sign in as admin with the password from the form to change them. The password is set on the first start only; change it later with cook server user passwd admin in the service's console."

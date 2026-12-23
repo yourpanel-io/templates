@@ -1,0 +1,14 @@
+slug: classicpress
+name: "ClassicPress"
+description: "Content management system"
+about: "A community-led CMS with the classic editor, forked from WordPress, with its data in a MariaDB database."
+version: 1.0.0
+tags: ["CMS"]
+license: "GPL-2.0"
+links:
+  - { label: "Website", url: "https://www.classicpress.net" }
+  - { label: "Documentation", url: "https://docs.classicpress.net" }
+  - { label: "Source code", url: "https://github.com/ClassicPress/ClassicPress" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 7 }
+check: { path: "/wp-admin/install.php", status: [200] }
+notes: "Open the address and run the installer to name the site and create the admin account. Do this at once: whoever opens it first becomes the admin."

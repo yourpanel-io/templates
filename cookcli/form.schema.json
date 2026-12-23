@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "cookcli",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "password": {
+      "type": "string",
+      "title": "Admin password",
+      "description": "For the user admin. Left empty, one is made for you.",
+      "x-secret": true,
+      "x-generate": "password"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/cooklang/cookcli:0.43.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

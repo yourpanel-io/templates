@@ -1,0 +1,12 @@
+slug: convertx
+name: "ConvertX"
+description: "File converter"
+about: "Convert documents, images, audio and video between many formats on your own server."
+version: 1.0.0
+tags: ["Utilities", "Media"]
+license: "AGPL-3.0"
+links:
+  - { label: "Source code", url: "https://github.com/C4illin/ConvertX" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 8 }
+check: { path: "/setup", status: [200] }
+notes: "Open the address at once and create the first account. Sign-up is closed after it."

@@ -1,0 +1,14 @@
+slug: cloudbeaver
+name: "CloudBeaver"
+description: "Database manager in the browser"
+about: "Browse and query PostgreSQL, MySQL and other databases from the browser."
+version: 1.0.0
+tags: ["Database", "Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://dbeaver.com" }
+  - { label: "Documentation", url: "https://github.com/dbeaver/cloudbeaver/wiki" }
+  - { label: "Source code", url: "https://github.com/dbeaver/cloudbeaver" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 3 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the admin user and password you chose (shown in the service's environment), then add your database connections."

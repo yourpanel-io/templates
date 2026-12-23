@@ -1,0 +1,13 @@
+slug: cloudcommander
+name: "Cloud Commander"
+description: "File manager in the browser"
+about: "Manage, edit and upload the files of one volume from a two-panel file manager."
+version: 1.0.0
+tags: ["Storage", "Utilities"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://cloudcmd.io" }
+  - { label: "Source code", url: "https://github.com/coderaiser/cloudcmd" }
+needs: { cpu: "0.2", memoryMB: 256, diskGB: 6 }
+check: { path: "/", status: [401] }
+notes: "Sign in with the user and password you chose (shown in the service's environment). Your files are in the /data folder it opens."

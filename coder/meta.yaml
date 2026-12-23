@@ -1,0 +1,14 @@
+slug: coder
+name: "Coder"
+description: "Cloud development environments"
+about: "A control plane for remote development workspaces that are defined as Terraform templates."
+version: 1.0.0
+tags: ["Developer"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://coder.com" }
+  - { label: "Documentation", url: "https://coder.com/docs" }
+  - { label: "Source code", url: "https://github.com/coder/coder" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 3 }
+check: { path: "/healthz", status: [200] }
+notes: "Open the address at once and create the first account: it is the owner. Workspaces run on infrastructure you connect in a template, such as a cloud account or a Kubernetes cluster."

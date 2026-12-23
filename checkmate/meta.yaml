@@ -1,0 +1,14 @@
+slug: checkmate
+name: "Checkmate"
+description: "Uptime and server monitoring"
+about: "Watch websites, APIs and servers, get told when one goes down, and share a status page. Monitors and history are kept in its own MongoDB database."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://checkmate.so" }
+  - { label: "Documentation", url: "https://checkmate.so/docs" }
+  - { label: "Source code", url: "https://github.com/bluewave-labs/checkmate" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 5 }
+check: { path: "/", status: [200] }
+notes: "Open the address and create the first account: it becomes the admin."

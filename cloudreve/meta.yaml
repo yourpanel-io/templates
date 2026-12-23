@@ -1,0 +1,14 @@
+slug: cloudreve
+name: "Cloudreve"
+description: "File storage and sharing"
+about: "Your own cloud drive with share links, previews and several storage backends, with PostgreSQL and Redis."
+version: 1.0.0
+tags: ["Storage"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://cloudreve.org" }
+  - { label: "Documentation", url: "https://docs.cloudreve.org" }
+  - { label: "Source code", url: "https://github.com/cloudreve/Cloudreve" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 13 }
+check: { path: "/", status: [200] }
+notes: "Open the address and register the first account at once: it becomes the admin."
