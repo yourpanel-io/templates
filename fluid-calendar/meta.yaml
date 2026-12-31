@@ -1,0 +1,13 @@
+slug: fluid-calendar
+name: "FluidCalendar"
+description: "Calendar with task scheduling"
+about: "A calendar that plans your tasks into free time, with Google, Outlook and CalDAV calendars. Everything is kept in its own Postgres database."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://fluidcalendar.com" }
+  - { label: "Source code", url: "https://github.com/dotnetfactory/fluid-calendar" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 6 }
+check: { path: "/setup", status: [200] }
+notes: "Open /setup on the address and create the admin account. Google and Outlook calendars need OAuth credentials of your own, set under Settings > System."

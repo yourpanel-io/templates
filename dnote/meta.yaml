@@ -1,0 +1,14 @@
+slug: dnote
+name: "Dnote"
+description: "Notebook for the command line"
+about: "A simple notebook you write to from the terminal and read in the browser. The server keeps your notes and syncs them between the command line tool and the web app."
+version: 1.0.0
+tags: ["Productivity"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://www.getdnote.com" }
+  - { label: "Documentation", url: "https://www.getdnote.com/docs/server" }
+  - { label: "Source code", url: "https://github.com/dnote/dnote" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/health", status: [200] }
+notes: "Open the address and create your account. To stop others signing up afterwards, set DisableRegistration=true in the service's environment. Point the command line tool at the server with: dnote config set apiEndpoint <address>/api"

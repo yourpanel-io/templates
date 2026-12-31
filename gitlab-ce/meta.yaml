@@ -1,0 +1,14 @@
+slug: gitlab-ce
+name: "GitLab CE"
+description: "Git hosting with CI/CD"
+about: "GitLab Community Edition: Git repositories, merge requests, issues, CI/CD pipelines, a package and container registry and a wiki in one application. This template serves Git over HTTPS; SSH is not reachable."
+version: 1.0.0
+tags: ["Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://about.gitlab.com" }
+  - { label: "Documentation", url: "https://docs.gitlab.com/install/docker/" }
+  - { label: "Source code", url: "https://gitlab.com/gitlab-org/gitlab" }
+needs: { cpu: "2", memoryMB: 4096, diskGB: 36 }
+check: { path: "/users/sign_in", status: [200] }
+notes: "The first start takes several minutes while GitLab configures itself. Sign in as root with the password from the form, then turn off open sign-ups under Admin > Settings > General if you do not want them. Clone over HTTPS: SSH clone addresses shown in the interface do not work."

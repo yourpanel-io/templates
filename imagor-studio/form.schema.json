@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "imagor-studio",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "disk": {
+      "type": "integer",
+      "title": "Disk for images (GB)",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "shumc/imagor-studio:1.2.5",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

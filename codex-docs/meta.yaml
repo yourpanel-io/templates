@@ -1,0 +1,14 @@
+slug: codex-docs
+name: "CodeX Docs"
+description: "Documentation site with a block editor"
+about: "A documentation and knowledge base site built on Editor.js. Pages are kept in its own MongoDB database and uploads on a volume."
+version: 1.0.0
+tags: ["Documentation"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://docs.codex.so" }
+  - { label: "Documentation", url: "https://docs.codex.so/configuration" }
+  - { label: "Source code", url: "https://github.com/codex-team/codex.docs" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 8 }
+check: { path: "/", status: [200] }
+notes: "Readers need no account. To write, open /auth on the address and sign in with the editor password from the form; it is in the service's environment as APP_CONFIG_auth_password."

@@ -1,0 +1,14 @@
+slug: gogs
+name: "Gogs"
+description: "Simple self-hosted Git service"
+about: "A small, fast Git server with repositories, issues, pull requests, wikis and webhooks. This template serves Git over HTTPS; SSH access is switched off."
+version: 1.0.0
+tags: ["Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://gogs.io" }
+  - { label: "Documentation", url: "https://gogs.io/docs" }
+  - { label: "Source code", url: "https://github.com/gogs/gogs" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 7 }
+check: { path: "/", status: [200] }
+notes: "Open the address and register: the first account becomes the administrator. The settings file is written from the template at every start, so change settings through the service's environment rather than in app.ini."

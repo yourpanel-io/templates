@@ -1,0 +1,14 @@
+slug: linkwarden
+name: "Linkwarden"
+description: "Bookmark manager and archive"
+about: "Save and organise bookmarks in collections with tags, and keep a screenshot, PDF and readable copy of every page so links keep working after the site changes. Collections can be shared with others."
+version: 1.0.0
+tags: ["Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://linkwarden.app" }
+  - { label: "Documentation", url: "https://docs.linkwarden.app" }
+  - { label: "Source code", url: "https://github.com/linkwarden/linkwarden" }
+needs: { cpu: "1", memoryMB: 1536, diskGB: 18 }
+check: { path: "/login", status: [200] }
+notes: "Open the address and register the first account. To stop others registering afterwards, set NEXT_PUBLIC_DISABLE_REGISTRATION=true in the service's environment."

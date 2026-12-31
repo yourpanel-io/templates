@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "jenkins",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "disk": {
+      "type": "integer",
+      "title": "Disk for jobs and builds (GB)",
+      "default": 10,
+      "minimum": 2,
+      "maximum": 10000
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "jenkins/jenkins:2.580.3-lts",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "matomo",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "matomo:6.0.1-apache",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+slug: healthchecks
+name: "Healthchecks"
+description: "Cron job monitoring"
+about: "Gives each cron job or scheduled task a URL to ping, and alerts you by email, chat or webhook when a ping is late. Checks and their history are kept in its own Postgres database."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Website", url: "https://healthchecks.io" }
+  - { label: "Documentation", url: "https://healthchecks.io/docs/self_hosted/" }
+  - { label: "Source code", url: "https://github.com/healthchecks/healthchecks" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 6 }
+check: { path: "/accounts/login/", status: [200] }
+notes: "Sign in with the admin email and password of the form; the account is made on the first start. Email alerts and sign-up links need SMTP settings (EMAIL_HOST, EMAIL_PORT, EMAIL_HOST_USER, EMAIL_HOST_PASSWORD) in the environment."

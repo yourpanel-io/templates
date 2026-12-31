@@ -1,0 +1,14 @@
+slug: humhub
+name: "HumHub"
+description: "Social network for teams and communities"
+about: "An internal social network with spaces, a stream of posts, profiles, files and a module marketplace. Cron jobs, queue workers and live updates run inside the one container; data is kept in its own MariaDB database."
+version: 1.0.0
+tags: ["Communication"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.humhub.com" }
+  - { label: "Documentation", url: "https://docs.humhub.org" }
+  - { label: "Source code", url: "https://github.com/humhub/humhub" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address and follow the installer; the database is already configured. The last step creates the administrator account."

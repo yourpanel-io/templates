@@ -1,0 +1,14 @@
+slug: glitchtip
+name: "GlitchTip"
+description: "Error tracking and uptime monitoring"
+about: "Collects errors from your apps through the Sentry SDKs, groups them into issues and alerts you, with performance and uptime monitoring too. One process serves the site and runs the task queue; data is in its own Postgres database."
+version: 1.0.0
+tags: ["Monitoring", "Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://glitchtip.com" }
+  - { label: "Documentation", url: "https://glitchtip.com/documentation" }
+  - { label: "Source code", url: "https://gitlab.com/glitchtip/glitchtip-backend" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 8 }
+check: { path: "/_health/", status: [200] }
+notes: "Open the address and register: the first account becomes the administrator. Turn off open sign-up afterwards with ENABLE_USER_REGISTRATION=false. Email alerts need an EMAIL_URL in the environment."

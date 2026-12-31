@@ -1,0 +1,77 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "keila",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Admin email",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "maxLength": 200
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 10,
+      "description": "Left empty, a password is made for you."
+    },
+    "smtpHost": {
+      "type": "string",
+      "title": "SMTP host",
+      "default": "",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 300,
+      "description": "For system emails such as password resets. Optional, can be set later."
+    },
+    "smtpPort": {
+      "type": "integer",
+      "title": "SMTP port",
+      "default": 587,
+      "minimum": 1,
+      "maximum": 65535
+    },
+    "smtpUser": {
+      "type": "string",
+      "title": "SMTP user",
+      "default": "",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 300
+    },
+    "smtpPassword": {
+      "type": "string",
+      "title": "SMTP password",
+      "default": "",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 300,
+      "x-secret": true
+    },
+    "smtpFrom": {
+      "type": "string",
+      "title": "Sender address",
+      "default": "",
+      "pattern": "^[^\\s]*$",
+      "maxLength": 300,
+      "description": "The address system emails come from."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "pentacent/keila:0.40.2",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

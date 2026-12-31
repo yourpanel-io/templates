@@ -1,0 +1,12 @@
+slug: mailflow
+name: "MailFlow"
+description: "Webmail for your existing mailboxes"
+about: "A web mail client that connects to the IMAP and SMTP accounts you already have, including Gmail and Outlook, and shows them in one inbox with search, threads and push notifications. It does not host mail itself."
+version: 1.0.0
+tags: ["Communication"]
+license: "AGPL-3.0"
+links:
+  - { label: "Source code", url: "https://github.com/maathimself/mailflow" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 6 }
+check: { path: "/", status: [200] }
+notes: "Open the address straight away and register: the first account becomes the administrator. Then add your mail accounts with their IMAP and SMTP details."

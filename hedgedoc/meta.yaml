@@ -1,0 +1,14 @@
+slug: hedgedoc
+name: "HedgeDoc"
+description: "Collaborative Markdown editor"
+about: "Write Markdown notes together in real time in the browser, with diagrams, math and slide mode. Notes and accounts are kept in its own Postgres database."
+version: 1.0.0
+tags: ["Productivity", "Documentation"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://hedgedoc.org" }
+  - { label: "Documentation", url: "https://docs.hedgedoc.org" }
+  - { label: "Source code", url: "https://github.com/hedgedoc/hedgedoc" }
+needs: { cpu: "0.25", memoryMB: 384, diskGB: 4 }
+check: { path: "/", status: [200] }
+notes: "Open the address, choose Sign in and register with an email and password. Anyone who can reach the address can register; set CMD_ALLOW_EMAIL_REGISTER=false on the service once your accounts exist."

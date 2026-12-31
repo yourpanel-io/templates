@@ -1,0 +1,14 @@
+slug: koito
+name: "Koito"
+description: "Music scrobbler and listening stats"
+about: "A ListenBrainz-compatible scrobbler that records what you listen to and shows it as charts and history, with themes and imports from other services. Data is kept in SQLite on its volume."
+version: 1.0.0
+tags: ["Media"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://koito.io" }
+  - { label: "Documentation", url: "https://koito.io/reference/configuration/" }
+  - { label: "Source code", url: "https://github.com/gabehf/koito" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/", status: [200] }
+notes: "Sign in with the admin username and password you chose, then create an API key and point your scrobbler at the address as a ListenBrainz server."

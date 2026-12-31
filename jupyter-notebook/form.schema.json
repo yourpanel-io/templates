@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "jupyter",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "token": {
+      "type": "string",
+      "title": "Token",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 12,
+      "description": "Used to sign in. Left empty, one is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "quay.io/jupyter/scipy-notebook:2026-12-28",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

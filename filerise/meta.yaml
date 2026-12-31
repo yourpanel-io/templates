@@ -1,0 +1,13 @@
+slug: filerise
+name: "FileRise"
+description: "File manager and sharing"
+about: "A web file manager with drag-and-drop uploads, folder permissions, share links, upload-only request links, tags, previews and WebDAV. Files and settings are kept on volumes."
+version: 1.0.0
+tags: ["Storage"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/error311/FileRise" }
+  - { label: "Documentation", url: "https://github.com/error311/FileRise/wiki" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 12 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address and create the admin account on the first page."

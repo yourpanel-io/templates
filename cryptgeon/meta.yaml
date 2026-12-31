@@ -1,0 +1,12 @@
+slug: cryptgeon
+name: "Cryptgeon"
+description: "Self-destructing encrypted notes and files"
+about: "Share a note or file through a link that expires after a number of views or minutes. Content is encrypted in the browser, so the server only ever holds ciphertext, kept in its own Redis."
+version: 1.0.0
+tags: ["Security"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/cupcakearmy/cryptgeon" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 1 }
+check: { path: "/api/live/", status: [200] }
+notes: "Open the address and create a note: there are no accounts. Anyone who can reach the address can create notes."

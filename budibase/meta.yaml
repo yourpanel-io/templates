@@ -1,0 +1,14 @@
+slug: budibase
+name: "Budibase"
+description: "Internal tools and forms"
+about: "Build internal apps, forms, portals and automations on top of its own tables or your existing databases and APIs. This runs the single-image edition, which keeps its own CouchDB, object storage and Redis inside the container."
+version: 1.0.0
+tags: ["Developer", "Productivity"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://budibase.com" }
+  - { label: "Documentation", url: "https://docs.budibase.com" }
+  - { label: "Source code", url: "https://github.com/Budibase/budibase" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 21 }
+check: { path: "/health", status: [200] }
+notes: "Open the address and create the admin account on the first page. The first start takes a few minutes while the bundled services are prepared."

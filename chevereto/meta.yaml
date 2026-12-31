@@ -1,0 +1,14 @@
+slug: chevereto
+name: "Chevereto"
+description: "Image and video hosting"
+about: "A self-hosted image and video hosting site with albums, user accounts, likes and an upload API. Uploads are kept on a volume and everything else in its own MySQL database."
+version: 1.0.0
+tags: ["Media"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://chevereto.com" }
+  - { label: "Documentation", url: "https://v4-docs.chevereto.com" }
+  - { label: "Source code", url: "https://github.com/chevereto/chevereto" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 12 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address to run the installer and create the admin account."

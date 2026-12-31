@@ -1,0 +1,14 @@
+slug: langflow
+name: "Langflow"
+description: "Visual builder for AI agents and flows"
+about: "Build agents, retrieval pipelines and other model-driven flows by connecting components on a canvas, then run them from the playground or serve them as APIs. Flows and users are kept in its own Postgres database."
+version: 1.0.0
+tags: ["AI", "Automation"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.langflow.org" }
+  - { label: "Documentation", url: "https://docs.langflow.org" }
+  - { label: "Source code", url: "https://github.com/langflow-ai/langflow" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 7 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the admin username and password of the form. Add your model provider keys in the settings. Flows can run code, so give accounts only to people you trust."

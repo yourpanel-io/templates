@@ -1,0 +1,14 @@
+slug: forgejo
+name: "Forgejo"
+description: "Community Git hosting"
+about: "Self-hosted Git with pull requests, issues, wikis, packages and CI through Forgejo Actions, developed by a community under a non-profit. This template serves Git over HTTPS; SSH access is switched off."
+version: 1.0.0
+tags: ["Developer"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://forgejo.org" }
+  - { label: "Documentation", url: "https://forgejo.org/docs/latest/" }
+  - { label: "Source code", url: "https://codeberg.org/forgejo/forgejo" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 11 }
+check: { path: "/api/healthz", status: [200] }
+notes: "Open the address, confirm the installation page (the database is filled in), and create the administrator account there or register: the first account is the admin."

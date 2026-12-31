@@ -1,0 +1,14 @@
+slug: jupyter-notebook
+name: "Jupyter Notebook"
+description: "Notebooks for code, data and charts"
+about: "Write and run Python notebooks in the browser, mixing code, results, charts and notes. This template uses the Jupyter scipy image with pandas, matplotlib, scikit-learn and other common data libraries; the home folder is kept on a volume."
+version: 1.0.0
+tags: ["Developer", "AI"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Website", url: "https://jupyter.org" }
+  - { label: "Documentation", url: "https://jupyter-docker-stacks.readthedocs.io" }
+  - { label: "Source code", url: "https://github.com/jupyter/notebook" }
+needs: { cpu: "1", memoryMB: 1024, diskGB: 10 }
+check: { path: "/api", status: [200] }
+notes: "Open the address and sign in with the token from the form (JUPYTER_TOKEN in the service's environment). Keep your work under /home/jovyan, which is on the volume; packages installed with pip --user are kept there too. The image is large, so the first start takes a while."

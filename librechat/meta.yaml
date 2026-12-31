@@ -1,0 +1,14 @@
+slug: librechat
+name: "LibreChat"
+description: "Chat with many language models"
+about: "One chat interface for OpenAI, Google, Mistral, OpenRouter, local models and any OpenAI-compatible API, with conversation search, presets, agents and file uploads. Each user can bring their own API keys."
+version: 1.0.0
+tags: ["AI"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.librechat.ai" }
+  - { label: "Documentation", url: "https://www.librechat.ai/docs" }
+  - { label: "Source code", url: "https://github.com/danny-avila/LibreChat" }
+needs: { cpu: "1", memoryMB: 1536, diskGB: 18 }
+check: { path: "/health", status: [200] }
+notes: "Open the address and register: the first account is the administrator. Users enter their own provider keys in the chat; to set keys for everyone, put OPENAI_API_KEY and the other provider keys in the service's environment. Set ALLOW_REGISTRATION=false once your accounts exist. Searching uploaded files (RAG) is not part of this template."

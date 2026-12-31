@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "fcaptcha",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "verifySecret": {
+      "type": "string",
+      "title": "Verify secret",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 16,
+      "pattern": "^[A-Za-z0-9._~-]+$",
+      "description": "What your backend sends to verify tokens. Left empty, one is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/webdecoy/fcaptcha:1.56.2",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

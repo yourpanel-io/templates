@@ -1,0 +1,14 @@
+slug: libredesk
+name: "Libredesk"
+description: "Customer support helpdesk"
+about: "A shared inbox for support teams: email and live chat conversations, assignment, SLAs, canned replies, automations, a help center and satisfaction surveys. Data is kept in its own Postgres database, with Redis for sessions."
+version: 1.0.0
+tags: ["Communication", "CRM"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://libredesk.io" }
+  - { label: "Documentation", url: "https://docs.libredesk.io" }
+  - { label: "Source code", url: "https://github.com/abhinavxd/libredesk" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 7 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the email System and the password in this service's environment (LIBREDESK_SYSTEM_USER_PASSWORD). Then set the root URL to this address under Admin, General, and add an inbox."

@@ -1,0 +1,14 @@
+slug: influxdb
+name: "InfluxDB"
+description: "Time series database"
+about: "InfluxDB 2 stores metrics, events and sensor readings as time series, with a web interface for exploring data, dashboards, tasks and alerts, and an HTTP API for writing and querying."
+version: 1.0.0
+tags: ["Database", "Monitoring"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.influxdata.com" }
+  - { label: "Documentation", url: "https://docs.influxdata.com/influxdb/v2/" }
+  - { label: "Source code", url: "https://github.com/influxdata/influxdb" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 11 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the user and password from the form. The organisation, the first bucket and an operator API token (DOCKER_INFLUXDB_INIT_ADMIN_TOKEN in the service's environment) are set up on the first start."

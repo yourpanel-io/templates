@@ -1,0 +1,14 @@
+slug: jenkins
+name: "Jenkins"
+description: "Automation and CI server"
+about: "The open source automation server for building, testing and deploying software, with pipelines as code and over a thousand plugins. This runs the long-term support release; builds run on the controller unless you add agents."
+version: 1.0.0
+tags: ["Developer", "Automation"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.jenkins.io" }
+  - { label: "Documentation", url: "https://www.jenkins.io/doc/" }
+  - { label: "Source code", url: "https://github.com/jenkinsci/jenkins" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 10 }
+check: { path: "/login", status: [200, 403] }
+notes: "The first page asks for an unlock password. Find it in the service's logs, or in /var/jenkins_home/secrets/initialAdminPassword, then pick plugins and create the admin user. Agents connect over WebSocket to the address."

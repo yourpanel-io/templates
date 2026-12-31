@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "grist",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Admin email",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "maxLength": 200
+    },
+    "bootKey": {
+      "type": "string",
+      "title": "Boot key",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 12,
+      "description": "Proves you run the server on the first visit. Left empty, one is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "gristlabs/grist:1.7.24",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

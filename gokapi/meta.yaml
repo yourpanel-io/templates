@@ -1,0 +1,13 @@
+slug: gokapi
+name: "Gokapi"
+description: "File sharing with expiring links"
+about: "Upload files and share them with links that expire after a number of downloads or days. Uploads can be end-to-end encrypted, and guests can be given upload requests."
+version: 1.0.0
+tags: ["Storage"]
+license: "AGPL-3.0"
+links:
+  - { label: "Documentation", url: "https://gokapi.readthedocs.io" }
+  - { label: "Source code", url: "https://github.com/Forceu/Gokapi" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 11 }
+check: { path: "/", status: [200, 301, 302, 307] }
+notes: "Open /setup on the address straight away and finish the setup wizard: until then anyone who reaches the address can configure it. Use the service's address as the public URL, and choose username and password sign-in for the admin account."

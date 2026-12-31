@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "gitlab",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "rootPassword": {
+      "type": "string",
+      "title": "Root password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 12,
+      "description": "Left empty, a password is made for you.",
+      "pattern": "^[A-Za-z0-9!@#%^&*()_+=.,:-]*$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "gitlab/gitlab-ce:19.7.0-ce.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

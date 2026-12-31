@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "flame",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Needed to change the dashboard. Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "pawelmalak/flame:2.4.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+slug: flame
+name: "Flame"
+description: "Start page for your server"
+about: "A start page that gathers your apps and bookmarks in one place, with a built-in editor, search and weather. Everyone can view it; changes need the password."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/pawelmalak/flame" }
+  - { label: "Documentation", url: "https://github.com/pawelmalak/flame/wiki" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address, choose the settings icon and sign in with the password you chose to add apps and bookmarks. If you left it empty, it is under the service's Environment as PASSWORD."

@@ -1,0 +1,14 @@
+slug: fcaptcha
+name: "FCaptcha"
+description: "Self-hosted CAPTCHA"
+about: "A CAPTCHA without image puzzles that combines proof of work with browser and interaction signals. It answers the same siteverify calls as the common hosted CAPTCHA services, so many apps can use it by changing two URLs."
+version: 1.0.0
+tags: ["Security", "Developer"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://webdecoy.com/product/fcaptcha/" }
+  - { label: "Documentation", url: "https://github.com/WebDecoy/FCaptcha#readme" }
+  - { label: "Source code", url: "https://github.com/WebDecoy/FCaptcha" }
+needs: { cpu: "0.25", memoryMB: 128, diskGB: 1 }
+check: { path: "/health", status: [200] }
+notes: "Open /demo/ on the address to try it. Load the widget from /fcaptcha.js on the address, and verify tokens from your backend with the verify secret of the form (in this service's environment as FCAPTCHA_VERIFY_SECRET)."

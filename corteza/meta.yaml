@@ -1,0 +1,14 @@
+slug: corteza
+name: "Corteza"
+description: "Low-code platform"
+about: "Build record-based business apps, workflows and reports without writing code. Corteza includes a CRM-style app builder, a workflow engine and an admin area for users and roles."
+version: 1.0.0
+tags: ["Productivity", "Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://cortezaproject.org" }
+  - { label: "Documentation", url: "https://docs.cortezaproject.org" }
+  - { label: "Source code", url: "https://github.com/cortezaproject/corteza" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/healthcheck", status: [200] }
+notes: "Open the address and sign up: the first account becomes the administrator. Set SMTP_HOST and the other SMTP_ settings in the environment so Corteza can send email confirmations and password resets."

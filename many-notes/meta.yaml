@@ -1,0 +1,14 @@
+slug: many-notes
+name: "Many Notes"
+description: "Markdown notes in vaults"
+about: "A Markdown note-taking app that keeps notes in vaults, with search, links and backlinks, templates and sharing with other users. Notes are stored as plain files on a volume, indexed in a built-in SQLite database."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://manynotes.app" }
+  - { label: "Documentation", url: "https://github.com/brufdev/many-notes#readme" }
+  - { label: "Source code", url: "https://github.com/brufdev/many-notes" }
+needs: { cpu: "0.25", memoryMB: 512, diskGB: 8 }
+check: { path: "/up", status: [200] }
+notes: "Open the address and create your account: the first one becomes the super admin, and registration then closes until you open it in the admin settings."

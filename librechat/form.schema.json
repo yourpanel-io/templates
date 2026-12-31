@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "librechat",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/librechat-ai/librechat:v0.9.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    },
+    "searchImage": {
+      "type": "string",
+      "title": "Search image",
+      "default": "getmeili/meilisearch:v1.35.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

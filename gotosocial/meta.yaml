@@ -1,0 +1,14 @@
+slug: gotosocial
+name: "GoToSocial"
+description: "Lightweight Fediverse server"
+about: "A small ActivityPub social network server for one person or a community, that federates with Mastodon and the rest of the Fediverse. It keeps its data in SQLite and its media on its own volume."
+version: 1.0.0
+tags: ["Communication"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://gotosocial.org" }
+  - { label: "Documentation", url: "https://docs.gotosocial.org" }
+  - { label: "Source code", url: "https://codeberg.org/superseriousbusiness/gotosocial" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 10 }
+check: { path: "/livez", status: [200] }
+notes: "The address is the instance's name for good: do not change it after the first start. Create the first account from the service's console with: /gotosocial/gotosocial admin account create --username you --email you@example.com --password 'a long password', then promote it with: /gotosocial/gotosocial admin account promote --username you. Restart the service afterwards. GoToSocial has no web client of its own: sign in with any Mastodon-compatible app."

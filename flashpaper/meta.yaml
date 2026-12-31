@@ -1,0 +1,12 @@
+slug: flashpaper
+name: "FlashPaper"
+description: "One-time encrypted secret sharing"
+about: "Paste a password or secret and get a link that works once: the message is encrypted on the server and destroyed after it is read. Secrets are kept in a SQLite file on a volume."
+version: 1.0.0
+tags: ["Security"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/AndrewPaglusch/FlashPaper" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 1 }
+check: { path: "/", status: [200] }
+notes: "Open the address and create a message: there are no accounts. Anyone who can reach the address can create messages."

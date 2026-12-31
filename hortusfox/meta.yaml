@@ -1,0 +1,14 @@
+slug: hortusfox
+name: "HortusFox"
+description: "Plant care for households and groups"
+about: "A collaborative plant manager: plants by location with photos, notes and history, plus tasks, inventory, a calendar and a group chat. Data is kept in its own MariaDB database."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://www.hortusfox.com" }
+  - { label: "Documentation", url: "https://www.hortusfox.com/documentation" }
+  - { label: "Source code", url: "https://github.com/danielbrendel/hortusfox-web" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 7 }
+check: { path: "/auth", status: [200] }
+notes: "Sign in with the admin email and password you chose. Add more users from the admin dashboard."

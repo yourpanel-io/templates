@@ -1,0 +1,14 @@
+slug: lms
+name: "LMS"
+description: "Music streaming server"
+about: "A lightweight music server with a web player, recommendations, playlists and MusicBrainz-aware tags, also reachable from Subsonic apps. It keeps its database on its own volume and reads music from a second one."
+version: 1.0.0
+tags: ["Media"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://lms-demo.poupon.dev" }
+  - { label: "Documentation", url: "https://github.com/epoupon/lms#readme" }
+  - { label: "Source code", url: "https://github.com/epoupon/lms" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 32 }
+check: { path: "/", status: [200] }
+notes: "Open the address right away and create the admin account. Put your music on the music volume (mounted at /music), add it as a library and start a scan."

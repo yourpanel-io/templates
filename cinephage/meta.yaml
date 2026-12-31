@@ -1,0 +1,14 @@
+slug: cinephage
+name: "Cinephage"
+description: "Movies, series and music library manager"
+about: "One app that monitors movies, series and music, searches indexers, sends releases to your download client, fetches subtitles and takes requests. It keeps its settings in a SQLite database on its own volume."
+version: 1.0.0
+tags: ["Media"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://docs.cinephage.net" }
+  - { label: "Documentation", url: "https://docs.cinephage.net" }
+  - { label: "Source code", url: "https://github.com/Cinephage/Cinephage" }
+needs: { cpu: "1", memoryMB: 1024, diskGB: 57 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address and create the first account. Add your download client and media server under Settings; downloads and the library live on the downloads and media volumes. The first start can take a few minutes."

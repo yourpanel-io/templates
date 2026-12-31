@@ -1,0 +1,14 @@
+slug: kavita
+name: "Kavita"
+description: "Reading server for books, comics and manga"
+about: "A fast, self-hosted digital library and web reader for manga, comics, ebooks and PDFs, with users, reading progress, collections and OPDS."
+version: 1.0.0
+tags: ["Media"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://www.kavitareader.com" }
+  - { label: "Documentation", url: "https://wiki.kavitareader.com" }
+  - { label: "Source code", url: "https://github.com/Kareadita/Kavita" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 22 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address right away and create the admin account on the first page. Upload your books into /library (for example from the service's files view), then add a library pointing at a folder under /library."

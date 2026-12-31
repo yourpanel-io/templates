@@ -1,0 +1,14 @@
+slug: hollo
+name: "Hollo"
+description: "Single-user fediverse microblog"
+about: "Federated microblogging software for one person that speaks ActivityPub, so it follows and is followed by Mastodon, Misskey and the rest of the fediverse. It has no timeline of its own: use any Mastodon-compatible client app."
+version: 1.0.0
+tags: ["Communication"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://docs.hollo.social" }
+  - { label: "Documentation", url: "https://docs.hollo.social/install/setup/" }
+  - { label: "Source code", url: "https://github.com/fedify-dev/hollo" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 6 }
+check: { path: "/setup", status: [200] }
+notes: "Open /setup on the address to set your sign-in email and password, then create your account. The domain cannot be changed once Hollo is set up, so attach your own domain first if you want one. Sign in from a Mastodon-compatible app with the address."

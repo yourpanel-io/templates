@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "gopeed",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "username": {
+      "type": "string",
+      "title": "User",
+      "default": "gopeed",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "disk": {
+      "type": "integer",
+      "title": "Disk for downloads (GB)",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "liwei2633/gopeed:v2.0.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

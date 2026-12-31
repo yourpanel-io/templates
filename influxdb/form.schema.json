@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "influxdb",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminUser": {
+      "type": "string",
+      "title": "User",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,40}$"
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "org": {
+      "type": "string",
+      "title": "Organisation",
+      "default": "main",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,60}$"
+    },
+    "bucket": {
+      "type": "string",
+      "title": "First bucket",
+      "default": "default",
+      "pattern": "^[A-Za-z0-9_.\\-]{1,60}$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "influxdb:2.10.3",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

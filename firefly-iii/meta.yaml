@@ -1,0 +1,14 @@
+slug: firefly-iii
+name: "Firefly III"
+description: "Personal finance manager"
+about: "Track accounts, budgets, bills and transactions with double-entry bookkeeping, rules and reports. Data is kept in its own MariaDB database, and a small cron service runs its daily jobs."
+version: 1.0.0
+tags: ["Finance"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://firefly-iii.org" }
+  - { label: "Documentation", url: "https://docs.firefly-iii.org" }
+  - { label: "Source code", url: "https://github.com/firefly-iii/firefly-iii" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 8 }
+check: { path: "/health", status: [200] }
+notes: "Open the address and register: the first account becomes the administrator. Registration stays open for others until you turn it off under Administration."

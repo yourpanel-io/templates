@@ -1,0 +1,14 @@
+slug: lubelogger
+name: "LubeLogger"
+description: "Vehicle maintenance records"
+about: "Keep the service history, fuel use, repairs, taxes and reminders for each of your vehicles, with receipts attached. Data is kept on its own volume."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://lubelogger.com" }
+  - { label: "Documentation", url: "https://docs.lubelogger.com" }
+  - { label: "Source code", url: "https://github.com/hargata/lubelog" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 4 }
+check: { path: "/", status: [200, 302] }
+notes: "Anyone with the address can use it until you turn on authentication: open Settings, enable authentication and set your username and password first."

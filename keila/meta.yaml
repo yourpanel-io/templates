@@ -1,0 +1,14 @@
+slug: keila
+name: "Keila"
+description: "Email newsletters"
+about: "Build contact lists with sign-up forms, write campaigns in a visual or Markdown editor, and send them through your own SMTP server or an email service. Data is kept in its own Postgres database."
+version: 1.0.0
+tags: ["Marketing"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.keila.io" }
+  - { label: "Documentation", url: "https://www.keila.io/docs" }
+  - { label: "Source code", url: "https://github.com/pentacent/keila" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 3 }
+check: { path: "/auth/login", status: [200] }
+notes: "Sign in with the admin email and password from the form. Add a sender with your SMTP or email service details before sending a campaign. Without the SMTP fields, system emails such as password resets are not sent; set the MAILER_SMTP_ variables on the service later to fix that. Open registration is off."

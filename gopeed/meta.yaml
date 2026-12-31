@@ -1,0 +1,14 @@
+slug: gopeed
+name: "Gopeed"
+description: "Download manager"
+about: "A fast download manager for HTTP, BitTorrent and magnet links, with a web interface, browser extensions, a REST API and JavaScript extensions for other sources. Downloads and settings are kept on volumes."
+version: 1.0.0
+tags: ["Utilities"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://gopeed.com" }
+  - { label: "Documentation", url: "https://docs.gopeed.com" }
+  - { label: "Source code", url: "https://github.com/GopeedLab/gopeed" }
+needs: { cpu: "0.5", memoryMB: 256, diskGB: 21 }
+check: { path: "/", status: [200, 401] }
+notes: "Sign in with the user and password you chose. Downloads are saved to the volume mounted at /app/Downloads. BitTorrent works for downloading, but other peers cannot connect in, so seeding is limited."

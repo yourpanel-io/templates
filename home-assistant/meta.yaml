@@ -1,0 +1,14 @@
+slug: home-assistant
+name: "Home Assistant"
+description: "Home automation with local control"
+about: "Control lights, sensors and other devices, build automations and dashboards, with thousands of integrations. Runs here without host networking, so devices that are found by network discovery or attached by USB have to be added another way."
+version: 1.0.0
+tags: ["Automation"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://www.home-assistant.io" }
+  - { label: "Documentation", url: "https://www.home-assistant.io/docs/" }
+  - { label: "Source code", url: "https://github.com/home-assistant/core" }
+needs: { cpu: "1", memoryMB: 1024, diskGB: 5 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address and create the owner account in the onboarding steps. On the first start the template writes a configuration.yaml that trusts the panel's proxy; keep its http section if you edit the file."

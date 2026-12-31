@@ -1,0 +1,13 @@
+slug: flatnotes
+name: "Flatnotes"
+description: "Markdown notes in plain files"
+about: "A simple notes app that keeps every note as a Markdown file in one folder, with full-text search, tags and a clean editor. No database: the notes are files on its volume."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Documentation", url: "https://github.com/dullage/flatnotes/wiki" }
+  - { label: "Source code", url: "https://github.com/dullage/flatnotes" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/health", status: [200] }
+notes: "Sign in with the username and password of the form."

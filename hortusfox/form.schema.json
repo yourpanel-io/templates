@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "adminEmail"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "hortusfox",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminEmail": {
+      "type": "string",
+      "title": "Admin email",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "description": "Enter an email address."
+    },
+    "adminPassword": {
+      "type": "string",
+      "title": "Admin password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Left empty, a password is made for you."
+    },
+    "timezone": {
+      "type": "string",
+      "title": "Time zone",
+      "default": "UTC",
+      "description": "For example Europe/Berlin.",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "ghcr.io/danielbrendel/hortusfox-web:v6.6",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

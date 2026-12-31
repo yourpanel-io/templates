@@ -1,0 +1,14 @@
+slug: imagor-studio
+name: "Imagor Studio"
+description: "Image gallery with a built-in editor"
+about: "A self-hosted image gallery that browses thousands of images without indexing, with drag-and-drop uploads and non-destructive, layered editing built on libvips."
+version: 1.0.0
+tags: ["Media"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://studio.imagor.net" }
+  - { label: "Documentation", url: "https://docs.studio.imagor.net" }
+  - { label: "Source code", url: "https://github.com/cshum/imagor-studio" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 11 }
+check: { path: "/health", status: [200] }
+notes: "Open the address right away: the first visit asks you to create the admin account."

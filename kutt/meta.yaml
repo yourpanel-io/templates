@@ -1,0 +1,14 @@
+slug: kutt
+name: "Kutt"
+description: "URL shortener"
+about: "Shorten links, choose custom addresses, set expiry and passwords, and see how often each link is opened. Has an API and browser extensions."
+version: 1.0.0
+tags: ["Utilities"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://kutt.it" }
+  - { label: "Documentation", url: "https://github.com/thedevs-network/kutt#readme" }
+  - { label: "Source code", url: "https://github.com/thedevs-network/kutt" }
+needs: { cpu: "0.2", memoryMB: 256, diskGB: 6 }
+check: { path: "/api/v2/health", status: [200] }
+notes: "Open the address straight away and create the administrator account. Sign-up and links without an account are off; set DISALLOW_REGISTRATION=false in the environment to let others register, and add the MAIL_ settings for password resets."

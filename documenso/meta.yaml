@@ -1,0 +1,14 @@
+slug: documenso
+name: "Documenso"
+description: "Document signing"
+about: "Send documents for electronic signature, sign them in the browser and keep an audit trail. Documents are kept in its own Postgres database and sealed with a certificate made on the first start."
+version: 1.0.0
+tags: ["Documents", "Productivity"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://documenso.com" }
+  - { label: "Documentation", url: "https://docs.documenso.com" }
+  - { label: "Source code", url: "https://github.com/documenso/documenso" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 3 }
+check: { path: "/api/health", status: [200] }
+notes: "Open the address and sign up for the first account. Fill in the SMTP fields so that signing requests and verification emails go out. The signing certificate is a self-signed one made on the first start; replace it with your own for signatures others can verify."

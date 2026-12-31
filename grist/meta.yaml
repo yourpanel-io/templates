@@ -1,0 +1,14 @@
+slug: grist
+name: "Grist"
+description: "Spreadsheets with a relational database"
+about: "A spreadsheet that works like a database: typed columns, linked tables, Python formulas, forms and access rules. Documents are stored on the service's volume."
+version: 1.0.0
+tags: ["Productivity", "Database"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://www.getgrist.com" }
+  - { label: "Documentation", url: "https://support.getgrist.com/self-managed/" }
+  - { label: "Source code", url: "https://github.com/gristlabs/grist-core" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 5 }
+check: { path: "/status", status: [200] }
+notes: "Open the address and enter the boot key from the form (it is also in the service's environment as GRIST_BOOT_KEY), then go through the quick setup with the admin email you gave. Set up a sign-in method there before sharing the address: without one, Grist has no login."

@@ -1,0 +1,14 @@
+slug: flagsmith
+name: "Flagsmith"
+description: "Feature flags and remote config"
+about: "Turn features on and off per environment, segment or user, and change remote settings without a release. The dashboard and the API run in one service, with its data in its own Postgres database."
+version: 1.0.0
+tags: ["Developer"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Website", url: "https://www.flagsmith.com" }
+  - { label: "Documentation", url: "https://docs.flagsmith.com/deployment/hosting/locally-api" }
+  - { label: "Source code", url: "https://github.com/Flagsmith/flagsmith" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 5 }
+check: { path: "/health/liveness", status: [200, 301] }
+notes: "Open the address and sign up; the first account creates the organisation. Point your SDKs at the address followed by /api/v1/."

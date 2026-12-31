@@ -1,0 +1,14 @@
+slug: ghostfolio
+name: "Ghostfolio"
+description: "Investment portfolio tracker"
+about: "Follow stocks, ETFs, crypto and other holdings across accounts, with performance, allocation and dividend views. Data is kept in its own Postgres database, with Redis as its cache."
+version: 1.0.0
+tags: ["Finance"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://ghostfol.io" }
+  - { label: "Documentation", url: "https://github.com/ghostfolio/ghostfolio#self-hosting" }
+  - { label: "Source code", url: "https://github.com/ghostfolio/ghostfolio" }
+needs: { cpu: "0.5", memoryMB: 1024, diskGB: 6 }
+check: { path: "/api/v1/health", status: [200] }
+notes: "Open the address and choose Get started: the first user becomes the admin. Keep the security token it shows, as it is how you sign in."

@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "kavita",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "disk": {
+      "type": "integer",
+      "title": "Disk for the library (GB)",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "timezone": {
+      "type": "string",
+      "title": "Time zone",
+      "default": "UTC",
+      "description": "For example Europe/Berlin.",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "jvmilazz0/kavita:0.9.2",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

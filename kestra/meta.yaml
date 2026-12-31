@@ -1,0 +1,14 @@
+slug: kestra
+name: "Kestra"
+description: "Workflow orchestration in YAML"
+about: "An event-driven orchestration platform: write flows in YAML in its editor, run them on schedules, events or webhooks, and follow every execution with logs and metrics, using hundreds of plugins. Flows, executions and queues are kept in its own Postgres database."
+version: 1.0.0
+tags: ["Automation", "Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://kestra.io" }
+  - { label: "Documentation", url: "https://kestra.io/docs" }
+  - { label: "Source code", url: "https://github.com/kestra-io/kestra" }
+needs: { cpu: "1", memoryMB: 2048, diskGB: 7 }
+check: { path: "/ui/", status: [200, 301, 302] }
+notes: "Open the address right away and create the admin account on the setup page. There is no Docker here, so script tasks need the Process task runner (taskRunner type io.kestra.plugin.core.runner.Process). The first start takes a minute or two."

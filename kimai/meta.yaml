@@ -1,0 +1,14 @@
+slug: kimai
+name: "Kimai"
+description: "Time tracking and invoicing"
+about: "Track working time for customers, projects and activities, with timesheets, reports, budgets, teams and invoices. Data is kept in its own MySQL database."
+version: 1.0.0
+tags: ["Productivity", "Finance"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://www.kimai.org" }
+  - { label: "Documentation", url: "https://www.kimai.org/documentation/docker.html" }
+  - { label: "Source code", url: "https://github.com/kimai/kimai" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 4 }
+check: { path: "/en/login", status: [200] }
+notes: "Sign in with the admin email and password from the form; that account is a super administrator."

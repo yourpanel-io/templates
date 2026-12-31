@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "documenso",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "smtpHost": {
+      "type": "string",
+      "title": "SMTP host",
+      "default": "",
+      "description": "Mail server for signing requests and account emails. Left empty, no email is sent."
+    },
+    "smtpPort": {
+      "type": "integer",
+      "title": "SMTP port",
+      "default": 587,
+      "minimum": 1,
+      "maximum": 65535
+    },
+    "smtpUser": {
+      "type": "string",
+      "title": "SMTP user",
+      "default": ""
+    },
+    "smtpPassword": {
+      "type": "string",
+      "title": "SMTP password",
+      "default": "",
+      "x-secret": true
+    },
+    "smtpFrom": {
+      "type": "string",
+      "title": "Sender address",
+      "default": "noreply@example.com",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "documenso/documenso:v2.23.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+slug: expenseowl
+name: "ExpenseOwl"
+description: "Simple expense and income tracker"
+about: "Track expenses and income by hand or from CSV imports, for one person or a household, with monthly charts by category. Data is kept as files on its volumes."
+version: 1.0.0
+tags: ["Finance"]
+license: "MIT"
+links:
+  - { label: "Source code", url: "https://github.com/Tanq16/ExpenseOwl" }
+  - { label: "Documentation", url: "https://github.com/Tanq16/ExpenseOwl/tree/main/docs" }
+needs: { cpu: "0.1", memoryMB: 128, diskGB: 2 }
+check: { path: "/", status: [200, 302, 303] }
+notes: "The service's logs show a one-time setup token (the setup_token field). Open the address, enter it and create the admin; the admin then creates the users who track money."

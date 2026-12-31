@@ -1,0 +1,14 @@
+slug: faved
+name: "Faved"
+description: "Bookmark manager with nested tags"
+about: "Save and organise bookmarks with nested tags, notes and previews, import them from any browser and save new ones with a bookmarklet. Bookmarks are kept in a SQLite database on a volume."
+version: 1.0.0
+tags: ["Productivity"]
+license: "MIT"
+links:
+  - { label: "Website", url: "https://faved.to" }
+  - { label: "Documentation", url: "https://faved.to/docs/getting-started/introduction" }
+  - { label: "Source code", url: "https://github.com/denho/faved" }
+needs: { cpu: "0.25", memoryMB: 256, diskGB: 2 }
+check: { path: "/", status: [200, 302] }
+notes: "Open the address and press Create database on the first page. Then create a user under Settings: until you do, anyone who can reach the address can use it."

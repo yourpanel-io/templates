@@ -1,0 +1,14 @@
+slug: hasura
+name: "Hasura"
+description: "Instant GraphQL and REST APIs over Postgres"
+about: "Hasura GraphQL Engine gives a database instant GraphQL and REST APIs with permissions, subscriptions, actions and event triggers, managed from a web console. It comes with its own Postgres database for metadata and data, and can connect to others."
+version: 1.0.0
+tags: ["Developer", "Database"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://hasura.io" }
+  - { label: "Documentation", url: "https://hasura.io/docs/2.0/index/" }
+  - { label: "Source code", url: "https://github.com/hasura/graphql-engine" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 3 }
+check: { path: "/healthz", status: [200] }
+notes: "Open /console on the address and enter the admin secret you chose. The plan's Postgres database is already connected as the data source named default."

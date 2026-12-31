@@ -1,0 +1,14 @@
+slug: matomo
+name: "Matomo"
+description: "Privacy-friendly web analytics"
+about: "Web analytics you host yourself: visits, goals, campaigns and ecommerce reports, with the data kept in its own MariaDB database."
+version: 1.0.0
+tags: ["Analytics"]
+license: "GPL-3.0"
+links:
+  - { label: "Website", url: "https://matomo.org" }
+  - { label: "Documentation", url: "https://matomo.org/docs/" }
+  - { label: "Source code", url: "https://github.com/matomo-org/matomo" }
+needs: { cpu: "0.5", memoryMB: 512, diskGB: 8 }
+check: { path: "/", status: [200] }
+notes: "Open the address and follow the installer: the database details are filled in already. Create the super user, then add the tracking code to your site. Under Administration, set the trusted hostname to the address if Matomo asks."

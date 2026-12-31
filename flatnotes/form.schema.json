@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "username"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "flatnotes",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "username": {
+      "type": "string",
+      "title": "Username",
+      "default": "admin",
+      "pattern": "^[A-Za-z0-9._-]+$",
+      "maxLength": 40
+    },
+    "password": {
+      "type": "string",
+      "title": "Password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[A-Za-z0-9._~-]+$",
+      "description": "Left empty, a password is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "dullage/flatnotes:v5.5.5",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

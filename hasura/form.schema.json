@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "hasura",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "adminSecret": {
+      "type": "string",
+      "title": "Admin secret",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "description": "Asked for by the console and sent by admin API clients. Left empty, one is made for you."
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "hasura/graphql-engine:v2.51.11",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

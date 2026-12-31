@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "filerise",
+      "x-serviceName": true,
+      "maxLength": 36
+    },
+    "timezone": {
+      "type": "string",
+      "title": "Time zone",
+      "default": "UTC",
+      "description": "For example Europe/Berlin.",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*$"
+    },
+    "disk": {
+      "type": "integer",
+      "title": "Disk for files (GB)",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "image": {
+      "type": "string",
+      "title": "Image",
+      "default": "error311/filerise-docker:v3.52.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    }
+  }
+}

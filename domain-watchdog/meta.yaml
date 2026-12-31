@@ -1,0 +1,14 @@
+slug: domain-watchdog
+name: "Domain Watchdog"
+description: "Domain expiry and registration tracker"
+about: "Follows domain names through public RDAP data, keeps their history and sends notifications when a domain changes or is about to expire. A worker refreshes watchlists in the background."
+version: 1.0.0
+tags: ["Monitoring"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://domainwatchdog.eu" }
+  - { label: "Documentation", url: "https://domainwatchdog.eu" }
+  - { label: "Source code", url: "https://github.com/maelgangloff/domain-watchdog" }
+needs: { cpu: "0.5", memoryMB: 768, diskGB: 7 }
+check: { path: "/", status: [200] }
+notes: "Open the address and register the first account. Registration stays open: turn it off afterwards by setting REGISTRATION_ENABLED=false on both services. Watchlists are refreshed by the worker every few minutes."
