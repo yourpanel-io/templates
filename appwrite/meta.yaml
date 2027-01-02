@@ -1,0 +1,14 @@
+slug: appwrite
+name: "Appwrite"
+description: "Backend for web and mobile apps"
+about: "Sign-in, databases, file storage, realtime and messaging for your apps, behind one API and a web console. Data is kept in its own MariaDB, Redis and ClickHouse."
+version: 1.0.0
+tags: ["Developer", "Database"]
+license: "BSD-3-Clause"
+links:
+  - { label: "Website", url: "https://appwrite.io" }
+  - { label: "Documentation", url: "https://appwrite.io/docs/advanced/self-hosting" }
+  - { label: "Source code", url: "https://github.com/appwrite/appwrite" }
+needs: { cpu: "2", memoryMB: 4096, diskGB: 41 }
+check: { path: "/v1/health/version", status: [200], contains: "version" }
+notes: "Open the address and sign up: the first account owns the console, and sign-up closes after it; invite everyone else from a project. The first start takes a few minutes while the database is set up. Functions, sites and their builds are not available here, as they need Docker on the server, and neither are MQTT push, screenshots from the Avatars API or certificates for custom domains. To upgrade, set the new version on every service that runs an appwrite/appwrite image, and on the console, and then open the Shell of the API service and run migrate."
