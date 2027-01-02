@@ -1,0 +1,14 @@
+slug: dify
+name: "Dify"
+description: "Build AI apps, agents and workflows"
+about: "A platform for building chat apps, agents and workflows on the language models of your choice, with knowledge bases over your own documents. Apps are published as web pages or as an API."
+version: 1.0.0
+tags: ["AI", "Automation"]
+license: "Dify Open Source License"
+links:
+  - { label: "Website", url: "https://dify.ai" }
+  - { label: "Documentation", url: "https://docs.dify.ai" }
+  - { label: "Source code", url: "https://github.com/langgenius/dify" }
+needs: { cpu: "2", memoryMB: 4096, diskGB: 35 }
+check: { path: "/console/api/setup", status: [200], contains: "step" }
+notes: "Open the address and create the administrator account on the first page; if you set a setup password, it is asked for first. Then add a model provider under Settings. The first start takes a few minutes while the database is prepared. Remote debugging of plugins is not available."

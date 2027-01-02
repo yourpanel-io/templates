@@ -1,0 +1,81 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "dify",
+      "x-serviceName": true,
+      "maxLength": 24,
+      "description": "The public proxy is named this; the other parts are named after it."
+    },
+    "initPassword": {
+      "type": "string",
+      "title": "Setup password",
+      "x-secret": true,
+      "maxLength": 30,
+      "pattern": "^[A-Za-z0-9._~-]*$",
+      "description": "Asked for before the administrator account can be created. Left empty, whoever opens the address first creates it."
+    },
+    "version": {
+      "type": "string",
+      "title": "Dify version",
+      "default": "1.21.1",
+      "x-advanced": true,
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "The version of the API, worker, web and agent images."
+    },
+    "sandboxImage": {
+      "type": "string",
+      "title": "Code sandbox image",
+      "default": "langgenius/dify-sandbox:0.2.15",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "pluginDaemonImage": {
+      "type": "string",
+      "title": "Plugin daemon image",
+      "default": "langgenius/dify-plugin-daemon:0.6.17-local",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "vectorImage": {
+      "type": "string",
+      "title": "Weaviate image",
+      "default": "cr.weaviate.io/semitechnologies/weaviate:1.39.13",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "storageImage": {
+      "type": "string",
+      "title": "File storage image",
+      "default": "rustfs/rustfs:1.1.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "S3-compatible storage for uploaded and generated files."
+    },
+    "proxyImage": {
+      "type": "string",
+      "title": "Proxy image",
+      "default": "nginx:1.30.9",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "squidImage": {
+      "type": "string",
+      "title": "Outbound proxy image",
+      "default": "ubuntu/squid:6.6-24.04_beta",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    }
+  }
+}
