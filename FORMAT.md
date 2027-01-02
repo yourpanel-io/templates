@@ -103,6 +103,7 @@ A plan holds at most 20 services. A service's `type` is `app`, `postgres`, `mysq
 | `env` | Lines of `NAME=value`, joined with `\n`. |
 | `command` | Replaces the image's command. |
 | `mounts` | Volumes: `{ name, mountPath, sizeGB }`. Add `shared: true` to let every replica use the volume at once, so the service can run more than one replica straight after install. See "Shared volumes" in CONTRIBUTING.md for when that is allowed. |
+| `files` | Text files put into the container: `{ path, content }`, such as a configuration file the app reads when it starts. Up to 20 files, 512 KB together. A file can't sit where a volume is mounted. |
 
 **postgres, mysql, mariadb, mongo, redis**
 
