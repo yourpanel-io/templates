@@ -1,0 +1,14 @@
+slug: supabase
+name: "Supabase"
+description: "Postgres with auth, APIs, realtime and storage"
+about: "A Postgres database with sign-in, instant REST and GraphQL APIs, realtime subscriptions, file storage and edge functions, managed from the Studio dashboard. This is the full self-hosted stack, behind one address."
+version: 1.0.0
+tags: ["Database", "Developer"]
+license: "Apache-2.0"
+links:
+  - { label: "Website", url: "https://supabase.com" }
+  - { label: "Documentation", url: "https://supabase.com/docs/guides/self-hosting/docker" }
+  - { label: "Source code", url: "https://github.com/supabase/supabase" }
+needs: { cpu: "2", memoryMB: 4096, diskGB: 24 }
+check: { path: "/auth/v1/.well-known/jwks.json", status: [200] }
+notes: "Open the address and sign in to Studio with the dashboard user and password, found in the environment of the gateway service (DASHBOARD_USERNAME, DASHBOARD_PASSWORD). Apps reach the APIs at the same address with the anon key, SUPABASE_ANON_KEY in the same place; SUPABASE_SERVICE_KEY is for servers only. The first start takes a few minutes while the database is prepared, and services restart until it is ready. Image transformations and the logs pages are not included."

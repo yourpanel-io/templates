@@ -1,0 +1,245 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName",
+    "dashboardUser"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "supabase",
+      "x-serviceName": true,
+      "maxLength": 30,
+      "description": "The gateway gets this name; the other services are named after it."
+    },
+    "dashboardUser": {
+      "type": "string",
+      "title": "Dashboard user",
+      "default": "supabase",
+      "pattern": "^[A-Za-z0-9._-]+$",
+      "maxLength": 64,
+      "description": "The user name for signing in to Studio."
+    },
+    "dashboardPassword": {
+      "type": "string",
+      "title": "Dashboard password",
+      "x-secret": true,
+      "x-generate": "password",
+      "minLength": 8,
+      "pattern": "^[A-Za-z0-9._~-]+$",
+      "description": "Left empty, a password is made for you."
+    },
+    "siteUrl": {
+      "type": "string",
+      "title": "Site address",
+      "pattern": "^https?://[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "Your app's address, where sign-in emails lead back to. Left empty, the Supabase address is used."
+    },
+    "redirectUrls": {
+      "type": "string",
+      "title": "Additional redirect addresses",
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 2000,
+      "x-advanced": true,
+      "description": "Other addresses sign-in may return to, separated by commas."
+    },
+    "disableSignup": {
+      "type": "boolean",
+      "title": "Turn off sign-up",
+      "default": false,
+      "description": "Only users you invite or create can sign in."
+    },
+    "smtp": {
+      "type": "boolean",
+      "title": "Send email through a mail server",
+      "default": false,
+      "description": "Needed to confirm addresses and reset passwords. Without it, new addresses are taken as confirmed."
+    },
+    "smtpHost": {
+      "type": "string",
+      "title": "SMTP host",
+      "default": "smtp.example.com",
+      "pattern": "^[A-Za-z0-9.-]+$",
+      "maxLength": 253,
+      "x-showIf": { "smtp": true }
+    },
+    "smtpPort": {
+      "type": "integer",
+      "title": "SMTP port",
+      "default": 587,
+      "minimum": 1,
+      "maximum": 65535,
+      "x-showIf": { "smtp": true }
+    },
+    "smtpUser": {
+      "type": "string",
+      "title": "SMTP user",
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "x-showIf": { "smtp": true }
+    },
+    "smtpPassword": {
+      "type": "string",
+      "title": "SMTP password",
+      "x-secret": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "x-showIf": { "smtp": true }
+    },
+    "smtpFrom": {
+      "type": "string",
+      "title": "Sender address",
+      "default": "noreply@example.com",
+      "pattern": "^[^@\\s\\\"']+@[^@\\s\\\"']+\\.[^@\\s\\\"']+$",
+      "description": "Enter an email address.",
+      "x-showIf": { "smtp": true }
+    },
+    "smtpSenderName": {
+      "type": "string",
+      "title": "Sender name",
+      "default": "Supabase",
+      "pattern": "^[^\\\"']+$",
+      "maxLength": 100,
+      "x-showIf": { "smtp": true }
+    },
+    "databaseSizeGB": {
+      "type": "integer",
+      "title": "Database disk (GB)",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 1000,
+      "x-advanced": true
+    },
+    "storageSizeGB": {
+      "type": "integer",
+      "title": "File storage disk (GB)",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 1000,
+      "x-advanced": true
+    },
+    "pooler": {
+      "type": "boolean",
+      "title": "Connection pooler",
+      "default": true,
+      "x-advanced": true,
+      "description": "Supavisor, for apps of this project that connect to Postgres."
+    },
+    "functionsVerifyJwt": {
+      "type": "boolean",
+      "title": "Edge functions check the JWT",
+      "default": false,
+      "x-advanced": true,
+      "description": "Applies to every function."
+    },
+    "studioOrganization": {
+      "type": "string",
+      "title": "Studio organization name",
+      "default": "Default Organization",
+      "pattern": "^[^\\\"']+$",
+      "maxLength": 100,
+      "x-advanced": true
+    },
+    "studioProject": {
+      "type": "string",
+      "title": "Studio project name",
+      "default": "Default Project",
+      "pattern": "^[^\\\"']+$",
+      "maxLength": 100,
+      "x-advanced": true
+    },
+    "openaiApiKey": {
+      "type": "string",
+      "title": "OpenAI API key",
+      "x-secret": true,
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "For the SQL assistant in Studio. Optional."
+    },
+    "kongImage": {
+      "type": "string",
+      "title": "Gateway image",
+      "default": "kong/kong:3.9.5",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "studioImage": {
+      "type": "string",
+      "title": "Studio image",
+      "default": "supabase/studio:2026.12.21-sha-0ceff90",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "dbImage": {
+      "type": "string",
+      "title": "Postgres image",
+      "default": "supabase/postgres:17.6.1.136",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "Keep the major version: a new one needs the database upgraded first."
+    },
+    "authImage": {
+      "type": "string",
+      "title": "Auth image",
+      "default": "supabase/gotrue:v2.200.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "restImage": {
+      "type": "string",
+      "title": "REST image",
+      "default": "postgrest/postgrest:v14.18",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "realtimeImage": {
+      "type": "string",
+      "title": "Realtime image",
+      "default": "supabase/realtime:v2.190.20",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "storageImage": {
+      "type": "string",
+      "title": "Storage image",
+      "default": "supabase/storage-api:v1.112.8",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "metaImage": {
+      "type": "string",
+      "title": "Postgres meta image",
+      "default": "supabase/postgres-meta:v1.1.1",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "functionsImage": {
+      "type": "string",
+      "title": "Edge runtime image",
+      "default": "supabase/edge-runtime:v1.82.0",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300
+    },
+    "poolerImage": {
+      "type": "string",
+      "title": "Pooler image",
+      "default": "supabase/supavisor:2.10.6",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "x-showIf": { "pooler": true }
+    }
+  }
+}
