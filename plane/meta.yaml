@@ -1,0 +1,14 @@
+slug: plane
+name: "Plane"
+description: "Project tracking for software teams"
+about: "Plan work with issues, cycles, modules, pages and views, alone or as a team, with a public board for sharing projects. It runs its web apps, API and background workers behind one address, with its own Postgres, Redis, RabbitMQ and object storage for uploads."
+version: 1.0.0
+tags: ["Productivity", "Developer"]
+license: "AGPL-3.0"
+links:
+  - { label: "Website", url: "https://plane.so" }
+  - { label: "Documentation", url: "https://developers.plane.so/self-hosting/overview" }
+  - { label: "Source code", url: "https://github.com/makeplane/plane" }
+needs: { cpu: "2", memoryMB: 4096, diskGB: 24 }
+check: { path: "/api/instances/", status: [200] }
+notes: "Open /god-mode/ on the address right away and create the instance admin account; until then anyone can claim it. Then open the address, sign up and create a workspace. Email, sign-in methods and other instance settings are in /god-mode/. The first start takes a few minutes while the database is set up."

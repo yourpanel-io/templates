@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "required": [
+    "serviceName"
+  ],
+  "properties": {
+    "serviceName": {
+      "type": "string",
+      "title": "Service name",
+      "default": "plane",
+      "x-serviceName": true,
+      "maxLength": 32
+    },
+    "uploadLimitMB": {
+      "type": "integer",
+      "title": "Upload limit (MB)",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 1024,
+      "description": "The largest file that can be attached."
+    },
+    "version": {
+      "type": "string",
+      "title": "Plane version",
+      "default": "v1.5.3",
+      "x-advanced": true,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$",
+      "maxLength": 64,
+      "description": "The tag of the makeplane/plane-* images, the same for all of them."
+    },
+    "queueImage": {
+      "type": "string",
+      "title": "RabbitMQ image",
+      "default": "rabbitmq:3.13.6-management-alpine",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The image and version to run."
+    },
+    "storageImage": {
+      "type": "string",
+      "title": "Object storage image",
+      "default": "pgsty/silo:RELEASE.2026-09-16T00-00-00Z",
+      "x-advanced": true,
+      "pattern": "^[^\\s\\\"']+$",
+      "maxLength": 300,
+      "description": "The S3-compatible storage for uploads: the image and version to run."
+    }
+  }
+}
